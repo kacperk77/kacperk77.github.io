@@ -120,7 +120,7 @@ section.alt { background: var(--surface-2); border-top: 1px solid var(--line); b
 .service li::before { content: "→ "; color: var(--accent); font-weight: 700; }
 
 /* Industries */
-.industries { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.industries { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .industry { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
 .industry .ic { width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; margin-bottom: 14px; }
 .industry .ic svg { width: 22px; height: 22px; }
@@ -198,12 +198,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 @media (max-width: 980px) {
   .hero-grid, .case, .about, .contact { grid-template-columns: 1fr; }
   .services { grid-template-columns: repeat(2, 1fr); }
-  .problems, .steps, .industries { grid-template-columns: repeat(2, 1fr); }
+  .problems, .steps { grid-template-columns: repeat(2, 1fr); }
   .mock { position: static; }
   .about .photo { max-width: 240px; }
 }
 @media (max-width: 760px) {
   .nav-links { display: none; }
+  .industries { grid-template-columns: 1fr; }
   .nav-right { margin-left: auto; }
   .nav .btn-sm { display: none; }
 }
