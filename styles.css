@@ -119,6 +119,15 @@ section.alt { background: var(--surface-2); border-top: 1px solid var(--line); b
 .service ul { margin: auto 0 0; padding: 14px 0 0; border-top: 1px dashed var(--line); list-style: none; font-size: .88rem; color: var(--ink-2); display: grid; gap: 4px; }
 .service li::before { content: "→ "; color: var(--accent); font-weight: 700; }
 
+/* Industries */
+.industries { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.industry { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
+.industry .ic { width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; margin-bottom: 14px; }
+.industry .ic svg { width: 22px; height: 22px; }
+.industry-name { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.industry p { color: var(--ink-2); font-size: .94rem; }
+.industry .more { margin-top: auto; font-weight: 700; font-size: .92rem; text-decoration: none; }
+
 /* Case study */
 .case { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: start; }
 .tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--warm) 14%, transparent); color: var(--warm); margin-bottom: 14px; }
@@ -189,7 +198,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 @media (max-width: 980px) {
   .hero-grid, .case, .about, .contact { grid-template-columns: 1fr; }
   .services { grid-template-columns: repeat(2, 1fr); }
-  .problems, .steps { grid-template-columns: repeat(2, 1fr); }
+  .problems, .steps, .industries { grid-template-columns: repeat(2, 1fr); }
   .mock { position: static; }
   .about .photo { max-width: 240px; }
 }
@@ -203,6 +212,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .wrap { padding: 0 16px; }
   .hero { padding: 48px 0 40px; }
   section { padding: 52px 0; }
-  .services, .problems, .steps, .cred { grid-template-columns: 1fr; }
+  .services, .problems, .steps, .cred, .industries { grid-template-columns: 1fr; }
   .contact { padding: 32px 22px; border-radius: 18px; }
 }
