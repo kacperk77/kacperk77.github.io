@@ -154,6 +154,21 @@ section.alt { background: var(--surface-2); border-top: 1px solid var(--line); b
 .rec-btn { width: 40px; height: 40px; border-radius: 50%; background: #dc2626; flex: none; box-shadow: 0 0 0 6px rgba(220, 38, 38, .18); }
 .mock-caption { text-align: center; font-size: .8rem; color: var(--ink-2); margin-top: 12px; }
 
+/* CRM page */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 30px; border: 10px solid #14202e; box-shadow: var(--shadow); background: #14202e; }
+.shot figcaption { text-align: center; font-size: .8rem; color: var(--ink-2); margin-top: 12px; }
+.shot-hero { max-width: 320px; margin: 0 auto; }
+.verticals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.vertical { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
+.vertical .shot { max-width: 230px; margin: 0 auto 20px; }
+.vertical .shot img { border-width: 7px; border-radius: 24px; }
+.ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: .94rem; color: var(--ink-2); }
+.ticks li { padding-left: 22px; position: relative; }
+.ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
+.small { font-size: .88rem; margin-top: 20px; }
+.steps.steps-3 { grid-template-columns: repeat(3, 1fr); }
+
 /* Process */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
 .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; position: relative; }
@@ -204,7 +219,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 }
 @media (max-width: 760px) {
   .nav-links { display: none; }
-  .industries { grid-template-columns: 1fr; }
+  .industries, .verticals, .steps.steps-3 { grid-template-columns: 1fr; }
   .nav-right { margin-left: auto; }
   .nav .btn-sm { display: none; }
 }
@@ -213,6 +228,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .wrap { padding: 0 16px; }
   .hero { padding: 48px 0 40px; }
   section { padding: 52px 0; }
-  .services, .problems, .steps, .cred, .industries { grid-template-columns: 1fr; }
+  .services, .problems, .steps, .cred, .industries, .verticals { grid-template-columns: 1fr; }
   .contact { padding: 32px 22px; border-radius: 18px; }
 }
