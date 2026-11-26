@@ -161,6 +161,9 @@ section.alt { background: transparent; }
 .feature-list li { padding: 14px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); max-width: 42em; }
 .feature-list b { color: var(--ink); font-weight: 700; }
 .case-side { position: sticky; top: 96px; }
+.posts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 34em; margin: 20px 0 0; }
+.posts img { display: block; width: 100%; height: auto; }
+.posts + .small { margin-top: 10px; }
 
 /* Screenshots */
 .shot { margin: 0; }
