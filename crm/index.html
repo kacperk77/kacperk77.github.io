@@ -16,14 +16,14 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap nav">
-    <a class="brand" href="../"><span class="brand-mark">KK</span>Kacper Kalinowski</a>
+    <a class="brand" href="../">Kacper Kalinowski</a>
     <nav class="nav-links">
       <a href="#jak">Jak to działa</a>
       <a href="#dla-kogo">Dla kogo</a>
@@ -31,7 +31,7 @@
       <a href="#start">Jak zacząć</a>
     </nav>
     <div class="nav-right">
-      <div class="lang"><span>PL</span><a href="../en/crm/" hreflang="en">EN</a></div>
+      <div class="lang"><span>PL</span> / <a href="../en/crm/" hreflang="en" lang="en">EN</a></div>
       <a class="btn btn-primary btn-sm" href="#kontakt">Umów prezentację</a>
     </div>
   </div>
@@ -42,7 +42,6 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow">CRM dla agentów i doradców</div>
       <h1>CRM, który słucha, pamięta i przypomina.</h1>
       <p class="lead">Dla agentów nieruchomości, pośredników kredytowych i agentów ubezpieczeniowych. Po rozmowie mówisz kilka zdań, a aplikacja zapisuje ustalenia, tworzy zadania i pilnuje terminów. Na telefonie i laptopie.</p>
       <div class="cta-row">
@@ -58,10 +57,19 @@
   </div>
 </section>
 
+<section id="film">
+  <div class="wrap">
+    <div class="section-head"><h2>Zobacz CRM w działaniu</h2></div>
+    <figure class="demo">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ld-EnDsoVAE?rel=0" title="CRM dla agencji nieruchomości: prezentacja" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <figcaption>Pełna prezentacja w 8 minut, na prawdziwej aplikacji. Dane klientów są wymyślone.</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section id="jak" class="alt">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Jak to działa</div>
       <h2>Mówisz, aplikacja porządkuje, Ty dzwonisz do właściwych osób</h2>
     </div>
     <div class="steps steps-3">
@@ -75,26 +83,25 @@
 <section id="dla-kogo">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Dla kogo</div>
       <h2>Ta sama aplikacja, dopasowana do Twojej branży</h2>
       <p class="lead">Szablon notatki, etykiety klientów i terminy ustawiam pod to, czym naprawdę się zajmujesz.</p>
     </div>
     <div class="verticals">
       <article class="vertical">
         <figure class="shot"><img src="img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="Plan dnia agenta nieruchomości: spotkania z potwierdzeniem i zadania na dziś"></figure>
-        <div class="industry-name">Agenci nieruchomości</div>
+        <div class="who">Agenci nieruchomości</div>
         <h3>Spotkania, klienci i zapytania z portali</h3>
         <ul class="ticks">
           <li>Notatka po prezentacji z potrzebami i budżetem klienta</li>
           <li>Potwierdzenia spotkań SMS-em, bez dzwonienia</li>
-          <li>Zapytania z portali od razu jako zadania</li>
+          <li>Zapytania z Otodom od razu jako zadania, przy właściwej ofercie</li>
           <li>Dane do umowy przez bezpieczny link</li>
         </ul>
-        <p><a href="nieruchomosci/" style="font-weight:700;text-decoration:none">Więcej dla agentów nieruchomości, z ceną →</a></p>
+        <p><a href="nieruchomosci/" style="font-weight:600">Więcej dla agentów nieruchomości, z ceną</a></p>
       </article>
       <article class="vertical">
         <figure class="shot"><img src="img/kredyty.png" width="375" height="812" loading="lazy" alt="Lista klientów, którym nowa oferta obniżyłaby ratę, z miesięczną oszczędnością"></figure>
-        <div class="industry-name">Pośrednicy kredytowi</div>
+        <div class="who">Pośrednicy kredytowi</div>
         <h3>Sprawy, dokumenty i refinansowanie</h3>
         <ul class="ticks">
           <li>Karta kredytu wypełniona z notatki głosowej</li>
@@ -105,7 +112,7 @@
       </article>
       <article class="vertical">
         <figure class="shot"><img src="img/ubezpieczenia.png" width="375" height="812" loading="lazy" alt="Polisy do odnowienia w ciągu 30 dni z kwotą składki i statusem kontaktu"></figure>
-        <div class="industry-name">Agenci ubezpieczeniowi</div>
+        <div class="who">Agenci ubezpieczeniowi</div>
         <h3>Odnowienia, raty i sprzedaż dodatkowa</h3>
         <ul class="ticks">
           <li>Polisy kończące się za 30, 60 i 90 dni</li>
@@ -122,16 +129,15 @@
 <section id="co-dostajesz" class="alt">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Co dostajesz</div>
       <h2>Wszystko, czego potrzebujesz na co dzień</h2>
     </div>
     <div class="services">
       <article class="service"><h3>Telefon i laptop</h3><p>Jedna aplikacja na obu urządzeniach, bez instalowania ze sklepu.</p></article>
-      <article class="service"><h3>Twój kalendarz i poczta</h3><p>Spotkania z Kalendarza Google i zapytania z e-maili w jednym miejscu.</p></article>
+      <article class="service"><h3>Twój kalendarz i poczta</h3><p>Spotkania z Kalendarza Google i zapytania z e-maili w jednym miejscu. Rano plan na dziś w powiadomieniu.</p></article>
       <article class="service"><h3>Asystent AI</h3><p>Zadajesz pytanie o swoją bazę własnymi słowami i dostajesz odpowiedź z listą klientów.</p></article>
       <article class="service"><h3>Gotowe na zespół</h3><p>Asystent albo kolejny agent dostaje własne konto i widzi tylko to, do czego ma dostęp.</p></article>
-      <article class="service"><h3>Bezpieczeństwo</h3><p>Dane w UE, wrażliwe numery zaszyfrowane, nagrania usuwane po przepisaniu na tekst.</p></article>
       <article class="service"><h3>Dane rynkowe</h3><p>Oferty deweloperów i ceny transakcyjne na mapie, wycena dla sprzedającego i własne oferty w PDF.</p></article>
+      <article class="service"><h3>Posty na Instagram</h3><p>Karuzele z cenami z aktów i cennikami deweloperów dla wybranej okolicy, z mapą i gotowym opisem.</p></article>
       <article class="service"><h3>Twoja marka</h3><p>Logo i kolory Twojej firmy, także na formularzach wysyłanych klientom.</p></article>
     </div>
   </div>
@@ -140,11 +146,10 @@
 <section id="start">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Jak zacząć</div>
       <h2>Od prezentacji do pilota</h2>
     </div>
     <div class="steps steps-3">
-      <div class="step free"><span class="badge">Bezpłatnie</span><h3>Prezentacja</h3><p>Pokazuję aplikację na przykładowych danych i pytam, jak dziś pracujesz.</p></div>
+      <div class="step"><h3>Prezentacja</h3><p><span class="free">Bezpłatnie.</span> Pokazuję aplikację na przykładowych danych i pytam, jak dziś pracujesz.</p></div>
       <div class="step"><h3>Konfiguracja</h3><p>Import Twoich klientów, podłączenie kalendarza, poczty i SMS-ów, konta dla zespołu.</p></div>
       <div class="step"><h3>Pilot</h3><p>Kilka tygodni na prawdziwych klientach, potem decyzja.</p></div>
     </div>
@@ -174,8 +179,8 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Kacper Kalinowski · Warszawa</span>
-    <span><a href="../">Strona główna</a> · <a href="../en/crm/" hreflang="en">English version</a></span>
+    <span>© 2026 Kacper Kalinowski, Warszawa</span>
+    <span><a href="../">Strona główna</a> <a href="../en/crm/" hreflang="en">English version</a></span>
   </div>
 </footer>
 
