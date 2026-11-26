@@ -283,10 +283,15 @@ footer span a + a { margin-left: 18px; }
 .sect > .about-head h2 { position: static; }
 .portrait { display: block; width: 100%; max-width: 220px; height: auto; border-radius: 4px; margin-top: 12px; background: var(--rule); }
 .about-text { max-width: 40em; }
-.facts { margin: 32px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; border-top: 2px solid var(--rule-strong); }
+.facts { margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; border-top: 2px solid var(--rule-strong); }
 .facts div { padding: 12px 0; border-bottom: 1px solid var(--rule); }
 .facts dt { font-size: .9rem; color: var(--ink-2); }
 .facts dd { margin: 0; font-weight: 600; }
+.edu { display: flex; gap: 16px; align-items: center; margin-top: 28px; padding: 18px 20px; background: var(--sheet); border: 1px solid var(--rule); }
+.edu .ic { margin: 0; flex: none; width: 32px; height: 32px; }
+.edu p { margin: 0; }
+.edu-school { font-weight: 700; }
+.edu-field { color: var(--ink-2); font-size: .96rem; }
 .tools { margin-top: 24px; color: var(--ink-2); font-size: .98rem; }
 .tools b { color: var(--ink); }
 
