@@ -173,6 +173,51 @@ section.alt { background: transparent; }
 .cols p { color: var(--ink-2); }
 .cols .more { font-weight: 600; }
 
+/* Icons: one stroke set drawn for this site (sprite at the top of each page).
+   Grey on problems, accent on what I offer. */
+.ic {
+  display: block; box-sizing: content-box; width: 24px; height: 24px; padding: 10px;
+  fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 11%, transparent); border-radius: 10px;
+  margin-bottom: 16px;
+}
+.tiles-quiet .ic { color: var(--ink-2); background: color-mix(in srgb, var(--ink-2) 12%, transparent); }
+
+/* Icon tiles (problems, services, case summary) */
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px 36px; }
+.tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tiles-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tiles-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; }
+.tiles li { border-top: 2px solid var(--rule-strong); padding-top: 24px; }
+.tiles h3 { font-size: 1.12rem; margin-bottom: .35em; }
+.tiles p { margin: 0; color: var(--ink-2); font-size: .98rem; max-width: 30em; }
+.tiles-compact li { border-top-width: 1px; border-color: var(--rule); padding-top: 18px; }
+.tiles-compact .ic { margin-bottom: 12px; }
+.who { font-size: .95rem; color: var(--ink-2); margin-bottom: 6px; }
+
+/* Practice: the CRM shown on real screens, plus two smaller examples */
+.practice-main {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 48px; align-items: center;
+  background: var(--sheet); border: 1px solid var(--rule); padding: 44px 48px;
+}
+.practice-text h3 { font-size: clamp(1.4rem, 2.2vw, 1.75rem); letter-spacing: -.02em; }
+.practice-text p { color: var(--ink-2); max-width: 30em; }
+.practice-text .more { font-weight: 600; }
+.phones { margin: 0; }
+.phones > div { display: flex; gap: 16px; align-items: flex-start; padding-top: 28px; }
+.phones img { display: block; flex: 1 1 0; min-width: 0; height: auto; border-radius: 18px; border: 5px solid #1b2029; background: #1b2029; }
+.phones img:nth-child(2) { transform: translateY(-28px); }
+.phones figcaption { font-size: .86rem; color: var(--ink-2); margin-top: 4px; }
+.practice-more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; margin-top: 48px; }
+.practice-more article { border-top: 2px solid var(--rule-strong); padding-top: 24px; }
+.practice-more p:last-child { color: var(--ink-2); margin: 0; max-width: 32em; }
+
+/* Full feature list, folded away under the summary tiles */
+.more-features { margin-top: 28px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.more-features > summary { color: var(--accent); }
+.more-features[open] > summary { margin-bottom: 8px; }
+.more-features .feature-groups { padding-bottom: 28px; }
+
 /* Case study */
 .case { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; align-items: start; }
 .case-block { margin-bottom: 36px; }
@@ -261,6 +306,8 @@ footer a { color: var(--ink-2); }
 
 /* Responsive */
 @media (max-width: 1020px) {
+  .tiles-4, .tiles-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .practice-main { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero-grid, .case, .contact { grid-template-columns: minmax(0, 1fr); }
   .hero-grid { gap: 56px; }
   .sect { grid-template-columns: minmax(0, 1fr); gap: 28px; }
@@ -303,6 +350,17 @@ footer a { color: var(--ink-2); }
   .memo { padding: 20px 18px; }
   .record div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .lead { font-size: 1.1rem; }
+  .tiles-3, .tiles-2, .practice-more { grid-template-columns: minmax(0, 1fr); }
+  .tiles { gap: 28px 20px; }
+  .tiles-3 li, .tiles-2 li { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; padding-top: 20px; }
+  .tiles-3 .ic, .tiles-2 .ic { grid-row: span 2; margin: 0; }
+  .tiles-4 h3 { font-size: 1.02rem; }
+  .tiles-4 p { font-size: .92rem; }
+  .practice-main { padding: 26px 18px; }
+  .phones > div { gap: 10px; padding-top: 18px; }
+  .phones img { border-width: 3px; border-radius: 12px; }
+  .phones img:nth-child(2) { transform: translateY(-18px); }
+  .practice-more { gap: 28px; margin-top: 36px; }
 }
 @media (max-width: 360px) {
   .brand { font-size: .95rem; }

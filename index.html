@@ -33,6 +33,26 @@
   </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-sheet" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h8l-1 8 9-12h-8z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-docsearch" viewBox="0 0 24 24"><path d="M11 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l5 5v3"/><path d="M14 3v5h5"/><circle cx="16.5" cy="16.5" r="3"/><path d="m21 21-2.4-2.4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M8 17v-5M13 17V8M18 17v-8"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1"/><path d="M16 4.1a4 4 0 0 1 0 7.8M22 21v-1a6 6 0 0 0-4-5.7"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-calcheck" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+  </defs>
+</svg>
 
 <header class="top">
   <div class="wrap nav">
@@ -58,12 +78,12 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Mniej ręcznej pracy, lepsze decyzje w&nbsp;Twojej firmie.</h1>
-      <p class="lead">Automatyzuję powtarzalne zadania, buduję proste systemy CRM dopasowane do sposobu pracy firmy, wdrażam asystentów AI, zamieniam dane w konkretne wnioski i przygotowuję posty do social mediów. Dla małych i średnich firm.</p>
+      <p class="lead">Automatyzuję powtarzalne zadania, buduję CRM-y dopasowane do Twojej firmy i wdrażam AI. Dla małych i średnich firm.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#kontakt">Umów bezpłatną konsultację</a>
         <a class="link" href="#realizacje">Zobacz realizację</a>
       </div>
-      <p class="free-note">Na co dzień jestem data scientistem w międzynarodowej firmie. Pracuję z Warszawy, zdalnie lub na miejscu. Pierwsze spotkanie jest bezpłatne i do niczego nie zobowiązuje.</p>
+      <p class="free-note">Data scientist z Warszawy. Pracuję zdalnie lub na miejscu. Pierwsza rozmowa jest bezpłatna.</p>
     </div>
     <figure class="memo">
       <p class="memo-label"><span>Notatka głosowa po spotkaniu</span><span>0:28</span></p>
@@ -79,62 +99,67 @@
   </div>
 </section>
 
-<section>
-  <div class="wrap sect">
-    <header><h2>Gdzie firmy tracą najwięcej czasu</h2></header>
-    <div class="sect-body">
-      <ul class="rows">
-        <li><h3>Ręczne raporty</h3><p>Co miesiąc ktoś spędza dni na kopiowaniu danych między plikami Excela.</p></li>
-        <li><h3>Informacje w głowach</h3><p>Ustalenia z klientami są w notatkach, mailach i pamięci, a nie w jednym miejscu.</p></li>
-        <li><h3>Decyzje „na czuja”</h3><p>Dane są, ale nikt nie ma czasu, żeby wyciągnąć z nich wnioski.</p></li>
-        <li><h3>Powtarzalne zadania</h3><p>Przepisywanie dokumentów, odpowiadanie na te same pytania, ręczne przypomnienia.</p></li>
+<section class="problems">
+  <div class="wrap">
+    <div class="section-head"><h2>Gdzie firmy tracą najwięcej czasu</h2></div>
+      <ul class="tiles tiles-4 tiles-quiet">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-sheet"/></svg><h3>Ręczne raporty</h3><p>Dni kopiowania danych między plikami Excela.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>Informacje w głowach</h3><p>Ustalenia z klientami rozsiane po notatkach i mailach.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg><h3>Decyzje „na czuja”</h3><p>Dane są, ale nikt nie ma czasu ich przeanalizować.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-repeat"/></svg><h3>Powtarzalne zadania</h3><p>Przepisywanie, te same odpowiedzi, ręczne przypomnienia.</p></li>
       </ul>
-    </div>
   </div>
 </section>
 
 <section id="uslugi">
-  <div class="wrap sect">
-    <header>
+  <div class="wrap">
+    <div class="section-head">
       <h2>W czym mogę pomóc</h2>
-      <p>Każde rozwiązanie zaczynam od zrozumienia, jak działa Twoja firma, a nie od technologii.</p>
-    </header>
-    <div class="sect-body">
-      <ul class="rows">
-        <li><h3>Automatyzacja procesów</h3><div><p>Eliminuję powtarzalną, ręczną pracę: raporty, przepisywanie danych, maile, dokumenty i przypomnienia.</p><p class="also">Automatyczne raporty, przetwarzanie dokumentów przez AI, integracje między systemami.</p></div></li>
-        <li><h3>CRM i narzędzia na miarę</h3><div><p>Proste aplikacje dopasowane do Twojego sposobu pracy, zamiast drogiego, ogólnego CRM, którego nikt nie używa.</p><p class="also">Klienci, spotkania i zadania na telefonie i laptopie, z Kalendarzem Google.</p></div></li>
-        <li><h3>Asystenci AI i RAG</h3><div><p>Asystent, który odpowiada na pytania na podstawie dokumentów Twojej firmy: procedur, ofert, umów czy bazy wiedzy.</p><p class="also">Wyszukiwanie w dokumentach, wsparcie obsługi klienta, kontrola dostępu.</p></div></li>
-        <li><h3>Analiza danych i dashboardy</h3><div><p>Porządkuję dane firmy i pokazuję je w czytelnych raportach, aktualizowanych automatycznie.</p><p class="also">KPI w jednym miejscu, analiza sprzedaży i kosztów, czyszczenie i łączenie danych.</p></div></li>
-        <li><h3>Decyzje oparte na danych</h3><div><p>Pomagam zrozumieć, gdzie firma zarabia, a gdzie traci, i w jakim kierunku warto się rozwijać.</p><p class="also">Analiza klientów i rentowności, prognozy sprzedaży i popytu, rekomendacje dla zarządu.</p></div></li>
-        <li><h3>Treści do social mediów</h3><div><p>Przygotowuję propozycje postów na Instagram: sprawdzam, co naprawdę działa w Twojej branży, i robię z tego karuzele i scenariusze rolek na Twoich danych, a nie na ogólnikach.</p><p class="also">Analiza kont w branży, plan treści, karuzele z gotowym opisem i hashtagami.</p></div></li>
-        <li><h3>Wdrożenie AI w zespole</h3><div><p>Pokazuję zespołowi, jak bezpiecznie i skutecznie korzystać z narzędzi AI w codziennej pracy.</p><p class="also">Warsztaty, wybór narzędzi i zasad, zgodność z RODO i AI Act.</p></div></li>
-      </ul>
+      <p class="lead">Zaczynam od tego, jak działa Twoja firma, a nie od technologii.</p>
     </div>
+      <ul class="tiles tiles-3">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg><h3>Automatyzacja procesów</h3><p>Raporty, przepisywanie danych, maile i przypomnienia robią się same.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><h3>CRM na miarę</h3><p>Klienci, spotkania i zadania w telefonie, zsynchronizowane z Kalendarzem Google.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-docsearch"/></svg><h3>Asystent AI na Twoich dokumentach</h3><p>Odpowiada na pytania na podstawie procedur, ofert i umów firmy.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><h3>Dane, raporty i decyzje</h3><p>Czytelne dashboardy i analiza: gdzie firma zarabia, a gdzie traci.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><h3>Posty do social mediów</h3><p>Karuzele i scenariusze rolek oparte na Twoich danych i tym, co działa w branży.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-team"/></svg><h3>Wdrożenie AI w zespole</h3><p>Warsztaty i zasady bezpiecznej pracy z AI, zgodnie z RODO i AI Act.</p></li>
+      </ul>
   </div>
 </section>
 
 <section id="branze">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Jak to wygląda w praktyce</h2>
-      <p class="lead">Kilka przykładów tego, co mogę zautomatyzować lub zbudować w firmach podobnych do Twojej.</p>
-    </div>
-    <div class="cols">
-      <article>
+    <div class="section-head"><h2>Jak to wygląda w praktyce</h2></div>
+    <article class="practice-main">
+      <div class="practice-text">
+        <svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg>
         <p class="who">Nieruchomości, kredyty, ubezpieczenia</p>
         <h3>CRM z notatkami głosowymi</h3>
-        <p>Po spotkaniu wystarczy nagrać krótkie podsumowanie. System zapisuje potrzeby klienta, następny krok i zadania, a spotkania synchronizuje z kalendarzem. Z danych o rynku powstają też posty na Instagram.</p>
+        <p>Po spotkaniu nagrywasz kilka zdań. System zapisuje potrzeby klienta, tworzy zadania i wpisuje spotkania do kalendarza.</p>
         <a class="more" href="crm/">Zobacz, jak działa CRM</a>
-      </article>
+      </div>
+      <figure class="phones">
+        <div>
+          <img src="crm/img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="Plan dnia agenta nieruchomości: spotkania z potwierdzeniem i zadania na dziś">
+          <img src="crm/img/kredyty.png" width="375" height="812" loading="lazy" alt="Radar refinansowania dla doradcy kredytowego: klienci, którym nowa oferta obniży ratę">
+          <img src="crm/img/ubezpieczenia.png" width="375" height="812" loading="lazy" alt="Polisy do odnowienia w ciągu 30 dni z kwotą składki">
+        </div>
+        <figcaption>Ta sama aplikacja w trzech branżach. Dane fikcyjne.</figcaption>
+      </figure>
+    </article>
+    <div class="practice-more">
       <article>
+        <svg class="ic" aria-hidden="true"><use href="#i-package"/></svg>
         <p class="who">E-commerce</p>
-        <h3>Raporty sprzedaży i stanów magazynowych</h3>
-        <p>Dane ze sklepu, marketplace'ów i magazynu w jednym, automatycznie odświeżanym raporcie. Widzisz, co się sprzedaje, co zalega i czego zaraz zabraknie.</p>
+        <h3>Raporty sprzedaży i stanów</h3>
+        <p>Sklep, marketplace’y i magazyn w jednym raporcie. Widzisz, czego zaraz zabraknie.</p>
       </article>
       <article>
-        <p class="who">Gabinety i firmy usługowe</p>
+        <svg class="ic" aria-hidden="true"><use href="#i-calcheck"/></svg>
+        <p class="who">Gabinety i usługi</p>
         <h3>Przypomnienia o wizytach</h3>
-        <p>Klienci automatycznie dostają SMS lub e-mail przed wizytą i mogą jednym kliknięciem ją potwierdzić lub przełożyć. Mniej nieobecności, mniej telefonów.</p>
+        <p>SMS przed wizytą z potwierdzeniem jednym kliknięciem. Mniej nieobecności.</p>
       </article>
     </div>
   </div>
@@ -154,50 +179,59 @@
       <div>
         <div class="case-block">
           <h3>Wyzwanie</h3>
-          <p>Agent nieruchomości z Warszawy prowadzi własną firmę i stale brakuje mu czasu. Dwa największe problemy: pamiętanie, co ustalono podczas rozmów i spotkań, oraz potwierdzanie spotkań bez dzwonienia do każdego klienta. Do tego brak czasu na prowadzenie Instagrama.</p>
+          <p>Agent nieruchomości z Warszawy, jednoosobowa firma. Brakowało mu czasu na notatki po spotkaniach, potwierdzanie terminów i Instagram.</p>
         </div>
         <div class="case-block">
           <h3>Rozwiązanie</h3>
-          <div class="feature-groups">
-            <div class="feature-group">
-              <h4>Po spotkaniu</h4>
-              <ul class="feature-list">
-                <li><b>Notatka głosowa po spotkaniu.</b> Agent nagrywa krótkie podsumowanie, np. w samochodzie. AI transkrybuje je po polsku i układa w czytelną notatkę: potrzeby klienta, budżet, obiekcje, następny krok i „temperaturę” leadu. Nie dopisuje niczego, czego nie powiedziano. Nagranie zapisuje się w telefonie, więc brak internetu niczego nie gubi. Gdy spotkanie się kończy, telefon sam przypomina, żeby nagrać notatkę.</li>
-                <li><b>Komendy głosowe.</b> W nagraniu można też powiedzieć: „dodaj zadanie”, „wpisz spotkanie”, „Kowalski przełożył na sobotę”, „napisz Nowakowi, że…”. Aplikacja przygotowuje zadanie, zmianę lub wiadomość, a agent zatwierdza jednym dotknięciem.</li>
-                <li><b>Tryb jazdy.</b> Jeden duży przycisk nagrywania, bez pisania. Edycja i przegląd później, na laptopie.</li>
-              </ul>
+          <ul class="tiles tiles-2 tiles-compact">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><h3>Po spotkaniu</h3><p>Nagrywa kilka zdań w samochodzie, a AI robi z tego notatkę, zadania i spotkania.</p></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><h3>Kalendarz i klienci</h3><p>Kalendarz, poczta, telefony i SMS-y w karcie klienta. Terminy potwierdzane SMS-em.</p></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><h3>Rynek i wyceny</h3><p>Ceny z aktów notarialnych, ok. 50 deweloperów na mapie i gotowa wycena.</p></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><h3>Oferty i dokumenty</h3><p>Oferty w PDF, dane do umowy przez bezpieczny link i posty na Instagram.</p></li>
+          </ul>
+          <details class="more-features">
+            <summary>Zobacz wszystkie funkcje (14)</summary>
+            <div class="feature-groups">
+              <div class="feature-group">
+                <h4>Po spotkaniu</h4>
+                <ul class="feature-list">
+                  <li><b>Notatka głosowa po spotkaniu.</b> Agent nagrywa krótkie podsumowanie, np. w samochodzie. AI transkrybuje je po polsku i układa w czytelną notatkę: potrzeby klienta, budżet, obiekcje, następny krok i „temperaturę” leadu. Nie dopisuje niczego, czego nie powiedziano. Nagranie zapisuje się w telefonie, więc brak internetu niczego nie gubi. Gdy spotkanie się kończy, telefon sam przypomina, żeby nagrać notatkę.</li>
+                  <li><b>Komendy głosowe.</b> W nagraniu można też powiedzieć: „dodaj zadanie”, „wpisz spotkanie”, „Kowalski przełożył na sobotę”, „napisz Nowakowi, że…”. Aplikacja przygotowuje zadanie, zmianę lub wiadomość, a agent zatwierdza jednym dotknięciem.</li>
+                  <li><b>Tryb jazdy.</b> Jeden duży przycisk nagrywania, bez pisania. Edycja i przegląd później, na laptopie.</li>
+                </ul>
+              </div>
+              <div class="feature-group">
+                <h4>Kalendarz i kontakt z klientem</h4>
+                <ul class="feature-list">
+                  <li><b>Kalendarz Google i poczta.</b> Spotkania synchronizują się w obie strony i są dopasowywane do klientów. Zapytanie z Otodom staje się zadaniem przypisanym do właściwej oferty, z powiadomieniem na telefon. E-maile, na które nikt nie odpisał od ponad doby, też trafiają na listę zadań.</li>
+                  <li><b>Plan na dziś.</b> Rano powiadomienie ze spotkaniami i zadaniami na dziś. Ekran startowy pokazuje dzisiejsze spotkania z dojazdem i zaległe zadania do odhaczenia jednym dotknięciem.</li>
+                  <li><b>Telefony i SMS-y klienta.</b> Historia rozmów i wiadomości z numerem klienta trafia na jego kartę, razem z notatkami, spotkaniami i e-mailami. Aplikacja pilnuje też, z kim agent dawno nie rozmawiał.</li>
+                  <li><b>Przypomnienia SMS i brief przed spotkaniem.</b> Klient potwierdza, przekłada lub odwołuje termin, odpisując na SMS, a aplikacja sama odczytuje odpowiedź. Przed spotkaniem agent dostaje krótki brief z historii klienta.</li>
+                </ul>
+              </div>
+              <div class="feature-group">
+                <h4>Rynek i wyceny</h4>
+                <ul class="feature-list">
+                  <li><b>Asystent AI.</b> Pytanie o bazę własnymi słowami, głosem lub tekstem: „kto pytał o kredyt?”, „jakie ceny na Bemowie?”. Do tego dobór inwestycji pod potrzeby konkretnego klienta, z gotową wiadomością do niego.</li>
+                  <li><b>Rynek pierwotny.</b> Mapa i lista inwestycji około 50 deweloperów w Warszawie, aktualizowane codziennie: ceny, dostępność sprawdzana na stronach deweloperów, tempo sprzedaży, prospekty i linki do konkretnych lokali. Zakładka „Nie przegap” zbiera nowe inwestycje i obniżki cen.</li>
+                  <li><b>Ceny transakcyjne i wycena.</b> Rzeczywiste ceny sprzedaży mieszkań w Warszawie na mapie i w statystykach dzielnic oraz wycena dla nowego sprzedającego: cena startowa z planem B i gotowy dokument do wysłania właścicielom.</li>
+                </ul>
+              </div>
+              <div class="feature-group">
+                <h4>Oferty, dokumenty i zespół</h4>
+                <ul class="feature-list">
+                  <li><b>Własne oferty.</b> Mieszkania na sprzedaż i wynajem, pobierane ze strony biura na Otodom, z historią zmian ceny, datami umów i zdjęciami na Dysku Google biura. Z opisu ogłoszenia aplikacja sama wypełnia dane, a ofertę w PDF można wysłać klientowi (z logo firmy) lub innemu biuru (bez nazwy biura).</li>
+                  <li><b>Dane do umowy.</b> Klient wypełnia formularz na telefonie przez bezpieczny link i kod SMS. Numery wrażliwe są zaszyfrowane, a dane wychodzą jako PDF lub Word.</li>
+                  <li><b>Posty na Instagram.</b> W zakładce Posty agent wybiera dzielnicę, osiedle albo stację metra, a CRM składa karuzelę z cenami z aktów notarialnych lub cennikami deweloperów, mapą okolicy i gotowym opisem posta.</li>
+                  <li><b>Klienci, zadania i zespół.</b> Etapy sprzedaży, etykiety, zadania z listami dokumentów (np. akt notarialny) i przeciąganiem po dniach. Konta z rolami, gotowe na asystenta albo kolejne biuro z własną marką.</li>
+                </ul>
+              </div>
             </div>
-            <div class="feature-group">
-              <h4>Kalendarz i kontakt z klientem</h4>
-              <ul class="feature-list">
-                <li><b>Kalendarz Google i poczta.</b> Spotkania synchronizują się w obie strony i są dopasowywane do klientów. Zapytanie z Otodom staje się zadaniem przypisanym do właściwej oferty, z powiadomieniem na telefon. E-maile, na które nikt nie odpisał od ponad doby, też trafiają na listę zadań.</li>
-                <li><b>Plan na dziś.</b> Rano powiadomienie ze spotkaniami i zadaniami na dziś. Ekran startowy pokazuje dzisiejsze spotkania z dojazdem i zaległe zadania do odhaczenia jednym dotknięciem.</li>
-                <li><b>Telefony i SMS-y klienta.</b> Historia rozmów i wiadomości z numerem klienta trafia na jego kartę, razem z notatkami, spotkaniami i e-mailami. Aplikacja pilnuje też, z kim agent dawno nie rozmawiał.</li>
-                <li><b>Przypomnienia SMS i brief przed spotkaniem.</b> Klient potwierdza, przekłada lub odwołuje termin, odpisując na SMS, a aplikacja sama odczytuje odpowiedź. Przed spotkaniem agent dostaje krótki brief z historii klienta.</li>
-              </ul>
-            </div>
-            <div class="feature-group">
-              <h4>Rynek i wyceny</h4>
-              <ul class="feature-list">
-                <li><b>Asystent AI.</b> Pytanie o bazę własnymi słowami, głosem lub tekstem: „kto pytał o kredyt?”, „jakie ceny na Bemowie?”. Do tego dobór inwestycji pod potrzeby konkretnego klienta, z gotową wiadomością do niego.</li>
-                <li><b>Rynek pierwotny.</b> Mapa i lista inwestycji około 50 deweloperów w Warszawie, aktualizowane codziennie: ceny, dostępność sprawdzana na stronach deweloperów, tempo sprzedaży, prospekty i linki do konkretnych lokali. Zakładka „Nie przegap” zbiera nowe inwestycje i obniżki cen.</li>
-                <li><b>Ceny transakcyjne i wycena.</b> Rzeczywiste ceny sprzedaży mieszkań w Warszawie na mapie i w statystykach dzielnic oraz wycena dla nowego sprzedającego: cena startowa z planem B i gotowy dokument do wysłania właścicielom.</li>
-              </ul>
-            </div>
-            <div class="feature-group">
-              <h4>Oferty, dokumenty i zespół</h4>
-              <ul class="feature-list">
-                <li><b>Własne oferty.</b> Mieszkania na sprzedaż i wynajem, pobierane ze strony biura na Otodom, z historią zmian ceny, datami umów i zdjęciami na Dysku Google biura. Z opisu ogłoszenia aplikacja sama wypełnia dane, a ofertę w PDF można wysłać klientowi (z logo firmy) lub innemu biuru (bez nazwy biura).</li>
-                <li><b>Dane do umowy.</b> Klient wypełnia formularz na telefonie przez bezpieczny link i kod SMS. Numery wrażliwe są zaszyfrowane, a dane wychodzą jako PDF lub Word.</li>
-                <li><b>Posty na Instagram.</b> W zakładce Posty agent wybiera dzielnicę, osiedle albo stację metra, a CRM składa karuzelę z cenami z aktów notarialnych lub cennikami deweloperów, mapą okolicy i gotowym opisem posta.</li>
-                <li><b>Klienci, zadania i zespół.</b> Etapy sprzedaży, etykiety, zadania z listami dokumentów (np. akt notarialny) i przeciąganiem po dniach. Konta z rolami, gotowe na asystenta albo kolejne biuro z własną marką.</li>
-              </ul>
-            </div>
-          </div>
+          </details>
         </div>
         <div class="case-block">
           <h3>Social media</h3>
-          <p>Agent nie ma czasu na Instagram, więc przygotowuję mu propozycje postów. Zacząłem od analizy kont z branży nieruchomości i finansów: które rolki i karuzele ludzie zapisują i wysyłają znajomym, a które przechodzą bez echa. Na tej podstawie powstały zasady treści i kolejne posty: karuzele z prawdziwymi cenami z aktów i cennikami deweloperów dla konkretnych okolic Warszawy, poradniki dla kupujących i scenariusze rolek. Każdy post dostaje gotowy opis, hashtagi i podgląd, jak będzie wyglądał na telefonie. Liczby biorę tylko z danych, nigdy z głowy.</p>
+          <p>Przygotowuję też posty na Instagram. Najpierw sprawdziłem, które treści z branży ludzie zapisują i udostępniają. Teraz powstają z tego karuzele z prawdziwymi cenami dla konkretnych okolic Warszawy. Liczby biorę tylko z danych.</p>
           <div class="posts">
             <img src="crm/img/post-ceny.jpg" width="540" height="615" loading="lazy" alt="Okładka karuzeli: Ile naprawdę płaci się za metr kwadratowy w Warszawie? Nie ceny z ogłoszeń, ceny z aktów notarialnych.">
             <img src="crm/img/post-pytania.jpg" width="540" height="615" loading="lazy" alt="Okładka karuzeli: 5 pytań, zanim podpiszesz umowę z deweloperem.">
@@ -233,9 +267,7 @@
     <header><h2>Cześć, jestem Kacper</h2></header>
     <div class="sect-body about-text">
       <p class="lead">Jestem data scientistem. Na co dzień pracuję z danymi w międzynarodowej korporacji, a jednocześnie rozwijam się jako AI engineer, wdrażając modele AI w środowisku produkcyjnym.</p>
-      <p>Mam wykształcenie w obszarze Big Data, metod ilościowych i informatyki. Łączę wiedzę techniczną z rozumieniem biznesu: zanim napiszę linijkę kodu, chcę zrozumieć, na czym Twoja firma zarabia i co realnie oszczędzi Ci czas.</p>
-      <p>Poza pracą zbudowałem i na bieżąco rozwijam CRM z asystentem głosowym, z którego codziennie korzysta agent nieruchomości w Warszawie: od notatek głosowych i przypomnień SMS, przez dane rynkowe i wyceny, po oferty w PDF. Przygotowuję mu też posty na Instagram oparte na danych z tego CRM. Dzięki temu wiem, jak takie narzędzia sprawdzają się w prawdziwej pracy.</p>
-      <p>Korporacyjne standardy jakości i bezpieczeństwa danych przenoszę do małych i średnich firm, w prostszej i bardziej przystępnej formie.</p>
+      <p>Mam wykształcenie z Big Data, metod ilościowych i informatyki. Po godzinach rozwijam CRM, z którego codziennie korzysta agent nieruchomości w Warszawie, więc wiem, jak takie narzędzia sprawdzają się w prawdziwej pracy.</p>
       <dl class="facts">
         <div><dt>Wykształcenie</dt><dd>Big Data, metody ilościowe, informatyka</dd></div>
         <div><dt>Praca</dt><dd>Data Scientist w dużej organizacji</dd></div>

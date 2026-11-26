@@ -33,6 +33,26 @@
   </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-sheet" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h8l-1 8 9-12h-8z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-docsearch" viewBox="0 0 24 24"><path d="M11 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l5 5v3"/><path d="M14 3v5h5"/><circle cx="16.5" cy="16.5" r="3"/><path d="m21 21-2.4-2.4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M8 17v-5M13 17V8M18 17v-8"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1"/><path d="M16 4.1a4 4 0 0 1 0 7.8M22 21v-1a6 6 0 0 0-4-5.7"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-calcheck" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+  </defs>
+</svg>
 
 <header class="top">
   <div class="wrap nav">
@@ -58,12 +78,12 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Less manual work, better decisions in&nbsp;your business.</h1>
-      <p class="lead">I automate repetitive tasks, build simple CRM systems shaped around how your company works, deploy AI assistants, turn your data into clear conclusions and prepare social media posts. For small and medium businesses.</p>
+      <p class="lead">I automate repetitive tasks, build CRMs shaped around your business and put AI to work. For small and medium businesses.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#contact">Book a free consultation</a>
         <a class="link" href="#work">See a project</a>
       </div>
-      <p class="free-note">By day I'm a data scientist at a global company. I work from Warsaw, remotely or on-site. The first meeting is free and comes with no obligation.</p>
+      <p class="free-note">Data scientist based in Warsaw. I work remotely or on-site. The first conversation is free.</p>
     </div>
     <figure class="memo">
       <p class="memo-label"><span>Voice note after a meeting</span><span>0:28</span></p>
@@ -79,62 +99,67 @@
   </div>
 </section>
 
-<section>
-  <div class="wrap sect">
-    <header><h2>Where businesses lose the most time</h2></header>
-    <div class="sect-body">
-      <ul class="rows">
-        <li><h3>Manual reports</h3><p>Every month someone spends days copying data between Excel files.</p></li>
-        <li><h3>Knowledge in people's heads</h3><p>What was agreed with clients lives in notes, emails and memory, not in one place.</p></li>
-        <li><h3>Gut-feeling decisions</h3><p>The data is there, but nobody has time to turn it into conclusions.</p></li>
-        <li><h3>Repetitive tasks</h3><p>Retyping documents, answering the same questions, sending reminders by hand.</p></li>
+<section class="problems">
+  <div class="wrap">
+    <div class="section-head"><h2>Where businesses lose the most time</h2></div>
+      <ul class="tiles tiles-4 tiles-quiet">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-sheet"/></svg><h3>Manual reports</h3><p>Days spent copying data between Excel files.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>Knowledge in people’s heads</h3><p>What was agreed with clients is scattered across notes and emails.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg><h3>Gut-feeling decisions</h3><p>The data is there, but nobody has time to analyse it.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-repeat"/></svg><h3>Repetitive tasks</h3><p>Retyping, answering the same questions, reminders by hand.</p></li>
       </ul>
-    </div>
   </div>
 </section>
 
 <section id="services">
-  <div class="wrap sect">
-    <header>
+  <div class="wrap">
+    <div class="section-head">
       <h2>How I can help</h2>
-      <p>Every solution starts with understanding how your business works, not with the technology.</p>
-    </header>
-    <div class="sect-body">
-      <ul class="rows">
-        <li><h3>Process automation</h3><div><p>I remove repetitive manual work: reports, data entry, emails, documents and reminders.</p><p class="also">Automated reporting, AI document processing, integrations between systems.</p></div></li>
-        <li><h3>Custom CRM and tools</h3><div><p>Simple apps built around the way you work, instead of an expensive generic CRM nobody uses.</p><p class="also">Clients, meetings and tasks on phone and laptop, with Google Calendar.</p></div></li>
-        <li><h3>AI assistants and RAG</h3><div><p>An assistant that answers questions from your company's own documents: procedures, offers, contracts or knowledge base.</p><p class="also">Search across company documents, customer service support, access control.</p></div></li>
-        <li><h3>Data analysis and dashboards</h3><div><p>I organise your company's data and present it in clear reports that update automatically.</p><p class="also">KPIs in one place, sales and cost analysis, cleaning and joining data.</p></div></li>
-        <li><h3>Data-driven decisions</h3><div><p>I help you see where the business makes and loses money, and which direction is worth pursuing.</p><p class="also">Customer and profitability analysis, sales and demand forecasting, recommendations for management.</p></div></li>
-        <li><h3>Social media content</h3><div><p>I prepare Instagram post proposals: I look at what actually works in your industry and turn it into carousels and reel scripts built on your own data, not on generic advice.</p><p class="also">Industry account analysis, a content plan, carousels with a ready caption and hashtags.</p></div></li>
-        <li><h3>AI adoption in your team</h3><div><p>I show your team how to use AI tools safely and effectively in everyday work.</p><p class="also">Workshops, choosing tools and ground rules, GDPR and EU AI Act compliance.</p></div></li>
-      </ul>
+      <p class="lead">I start with how your business works, not with the technology.</p>
     </div>
+      <ul class="tiles tiles-3">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg><h3>Process automation</h3><p>Reports, data entry, emails and reminders that run on their own.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><h3>Custom CRM</h3><p>Clients, meetings and tasks on your phone, synced with Google Calendar.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-docsearch"/></svg><h3>AI assistant on your documents</h3><p>Answers questions from your company’s procedures, offers and contracts.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><h3>Data, reports and decisions</h3><p>Clear dashboards and analysis: where the business makes and loses money.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><h3>Social media posts</h3><p>Carousels and reel scripts built on your data and what works in your industry.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-team"/></svg><h3>AI adoption in your team</h3><p>Workshops and ground rules for using AI safely, GDPR and EU AI Act compliant.</p></li>
+      </ul>
   </div>
 </section>
 
 <section id="industries">
   <div class="wrap">
-    <div class="section-head">
-      <h2>What this looks like in practice</h2>
-      <p class="lead">A few examples of what I can automate or build for businesses like yours.</p>
-    </div>
-    <div class="cols">
-      <article>
+    <div class="section-head"><h2>What this looks like in practice</h2></div>
+    <article class="practice-main">
+      <div class="practice-text">
+        <svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg>
         <p class="who">Real estate, mortgages, insurance</p>
         <h3>CRM with voice notes</h3>
-        <p>After a meeting, just record a short summary. The system saves the client's needs, next step and tasks, and syncs meetings with the calendar. Its market data also feeds Instagram posts.</p>
+        <p>After a meeting you record a few sentences. The system saves the client’s needs, creates tasks and puts meetings in the calendar.</p>
         <a class="more" href="crm/">See how the CRM works</a>
-      </article>
+      </div>
+      <figure class="phones">
+        <div>
+          <img src="../crm/img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="A real estate agent’s day plan (in Polish): confirmed meetings and today’s tasks">
+          <img src="../crm/img/kredyty.png" width="375" height="812" loading="lazy" alt="Refinancing radar for a mortgage adviser (in Polish): clients a new offer would save money">
+          <img src="../crm/img/ubezpieczenia.png" width="375" height="812" loading="lazy" alt="Policies renewing in the next 30 days with premiums (in Polish)">
+        </div>
+        <figcaption>The same app in three industries. Fictional data, in Polish.</figcaption>
+      </figure>
+    </article>
+    <div class="practice-more">
       <article>
+        <svg class="ic" aria-hidden="true"><use href="#i-package"/></svg>
         <p class="who">E-commerce</p>
         <h3>Sales and stock reports</h3>
-        <p>Data from your shop, marketplaces and warehouse in one automatically refreshed report. See what sells, what sits on the shelf and what will run out soon.</p>
+        <p>Shop, marketplaces and warehouse in one report. See what’s about to run out.</p>
       </article>
       <article>
-        <p class="who">Clinics and service businesses</p>
+        <svg class="ic" aria-hidden="true"><use href="#i-calcheck"/></svg>
+        <p class="who">Clinics and services</p>
         <h3>Appointment reminders</h3>
-        <p>Clients automatically get an SMS or email before their appointment and can confirm or reschedule in one click. Fewer no-shows, fewer phone calls.</p>
+        <p>An SMS before each visit, confirmed in one click. Fewer no-shows.</p>
       </article>
     </div>
   </div>
@@ -154,50 +179,59 @@
       <div>
         <div class="case-block">
           <h3>The challenge</h3>
-          <p>A real estate agent in Warsaw runs his own business and is always short on time. His two biggest problems: remembering what was agreed in calls and meetings, and confirming meetings without phoning every client. On top of that, no time to run his Instagram.</p>
+          <p>A real estate agent in Warsaw running a one-person business. No time for notes after meetings, confirming appointments or Instagram.</p>
         </div>
         <div class="case-block">
           <h3>The solution</h3>
-          <div class="feature-groups">
-            <div class="feature-group">
-              <h4>After the meeting</h4>
-              <ul class="feature-list">
-                <li><b>Voice debrief after each meeting.</b> The agent records a short spoken summary, for example in the car. AI transcribes it in Polish and turns it into a clear note: client needs, budget, objections, next step and lead temperature. It never adds anything that wasn't said. The recording is kept on the phone, so losing signal loses nothing. When a meeting ends, the phone reminds him to record the note.</li>
-                <li><b>Voice commands.</b> The recording can also contain: "add a task", "book a meeting", "Kowalski moved it to Saturday", "write to Nowak that…". The app prepares the task, change or message and the agent approves it with one tap.</li>
-                <li><b>Driving mode.</b> One big record button, no typing. Review and editing happen later on the laptop.</li>
-              </ul>
+          <ul class="tiles tiles-2 tiles-compact">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><h3>After the meeting</h3><p>He records a few sentences in the car, and AI turns them into a note, tasks and meetings.</p></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><h3>Calendar and clients</h3><p>Calendar, email, calls and texts on the client card. Meetings confirmed by SMS.</p></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><h3>Market and valuations</h3><p>Notarial deed prices, about 50 developers on a map and a ready valuation.</p></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><h3>Listings and documents</h3><p>PDF offers, contract details via a secure link, and Instagram posts.</p></li>
+          </ul>
+          <details class="more-features">
+            <summary>See all 14 features</summary>
+            <div class="feature-groups">
+              <div class="feature-group">
+                <h4>After the meeting</h4>
+                <ul class="feature-list">
+                  <li><b>Voice debrief after each meeting.</b> The agent records a short spoken summary, for example in the car. AI transcribes it in Polish and turns it into a clear note: client needs, budget, objections, next step and lead temperature. It never adds anything that wasn't said. The recording is kept on the phone, so losing signal loses nothing. When a meeting ends, the phone reminds him to record the note.</li>
+                  <li><b>Voice commands.</b> The recording can also contain: "add a task", "book a meeting", "Kowalski moved it to Saturday", "write to Nowak that…". The app prepares the task, change or message and the agent approves it with one tap.</li>
+                  <li><b>Driving mode.</b> One big record button, no typing. Review and editing happen later on the laptop.</li>
+                </ul>
+              </div>
+              <div class="feature-group">
+                <h4>Calendar and client contact</h4>
+                <ul class="feature-list">
+                  <li><b>Google Calendar and e-mail.</b> Meetings sync both ways and are matched to clients. An Otodom inquiry becomes a task linked to the right listing, with a push notification. E-mails nobody has answered for over a day become tasks too.</li>
+                  <li><b>Today's plan.</b> A morning notification with today's meetings and tasks. The start screen shows today's meetings with directions and overdue tasks to tick off in one tap.</li>
+                  <li><b>Client calls and texts.</b> The history of calls and messages with a client's number lands on their page, next to notes, meetings and e-mails. The app also flags clients the agent hasn't spoken to for a while.</li>
+                  <li><b>SMS reminders and a pre-meeting brief.</b> The client confirms, reschedules or cancels by replying to the SMS and the app reads the reply on its own. Before the meeting the agent gets a short brief built from the client's history.</li>
+                </ul>
+              </div>
+              <div class="feature-group">
+                <h4>Market data and valuations</h4>
+                <ul class="feature-list">
+                  <li><b>AI assistant.</b> Ask about your data in your own words, by voice or text: "who asked about a mortgage?", "what are prices in Bemowo?". It also picks investments for a specific client and drafts the message to send.</li>
+                  <li><b>Primary market.</b> A map and list of investments from about 50 developers in Warsaw, updated daily: prices, availability checked on the developers' sites, sales pace, prospectuses and links to individual units. A "Don't miss" tab collects new investments and price drops.</li>
+                  <li><b>Transaction prices and valuation.</b> Real flat sale prices in Warsaw on a map and in district statistics, plus a valuation for a new seller: a start price with a plan B and a ready document to send to the owners.</li>
+                </ul>
+              </div>
+              <div class="feature-group">
+                <h4>Listings, documents and team</h4>
+                <ul class="feature-list">
+                  <li><b>Own listings.</b> Flats for sale and rent, pulled from the agency's Otodom page, with price change history, agreement dates and photos on the agency's Google Drive. The app fills in the details from the listing text, and a PDF offer can go to a client (with the company logo) or to another agency (without the agency's name).</li>
+                  <li><b>Contract details.</b> The client fills in a form on their phone through a secure link and an SMS code. Sensitive numbers are encrypted, and the data exports as PDF or Word.</li>
+                  <li><b>Instagram posts.</b> On the Posts tab the agent picks a district, an estate or a metro station, and the CRM builds a carousel from notarial deed prices or developers' price lists, with a map of the area and a ready post caption.</li>
+                  <li><b>Clients, tasks and team.</b> Sales stages, labels, tasks with document checklists (e.g. notarial deed) and drag-and-drop by day. Role-based accounts, ready for an assistant or another office with its own branding.</li>
+                </ul>
+              </div>
             </div>
-            <div class="feature-group">
-              <h4>Calendar and client contact</h4>
-              <ul class="feature-list">
-                <li><b>Google Calendar and e-mail.</b> Meetings sync both ways and are matched to clients. An Otodom inquiry becomes a task linked to the right listing, with a push notification. E-mails nobody has answered for over a day become tasks too.</li>
-                <li><b>Today's plan.</b> A morning notification with today's meetings and tasks. The start screen shows today's meetings with directions and overdue tasks to tick off in one tap.</li>
-                <li><b>Client calls and texts.</b> The history of calls and messages with a client's number lands on their page, next to notes, meetings and e-mails. The app also flags clients the agent hasn't spoken to for a while.</li>
-                <li><b>SMS reminders and a pre-meeting brief.</b> The client confirms, reschedules or cancels by replying to the SMS and the app reads the reply on its own. Before the meeting the agent gets a short brief built from the client's history.</li>
-              </ul>
-            </div>
-            <div class="feature-group">
-              <h4>Market data and valuations</h4>
-              <ul class="feature-list">
-                <li><b>AI assistant.</b> Ask about your data in your own words, by voice or text: "who asked about a mortgage?", "what are prices in Bemowo?". It also picks investments for a specific client and drafts the message to send.</li>
-                <li><b>Primary market.</b> A map and list of investments from about 50 developers in Warsaw, updated daily: prices, availability checked on the developers' sites, sales pace, prospectuses and links to individual units. A "Don't miss" tab collects new investments and price drops.</li>
-                <li><b>Transaction prices and valuation.</b> Real flat sale prices in Warsaw on a map and in district statistics, plus a valuation for a new seller: a start price with a plan B and a ready document to send to the owners.</li>
-              </ul>
-            </div>
-            <div class="feature-group">
-              <h4>Listings, documents and team</h4>
-              <ul class="feature-list">
-                <li><b>Own listings.</b> Flats for sale and rent, pulled from the agency's Otodom page, with price change history, agreement dates and photos on the agency's Google Drive. The app fills in the details from the listing text, and a PDF offer can go to a client (with the company logo) or to another agency (without the agency's name).</li>
-                <li><b>Contract details.</b> The client fills in a form on their phone through a secure link and an SMS code. Sensitive numbers are encrypted, and the data exports as PDF or Word.</li>
-                <li><b>Instagram posts.</b> On the Posts tab the agent picks a district, an estate or a metro station, and the CRM builds a carousel from notarial deed prices or developers' price lists, with a map of the area and a ready post caption.</li>
-                <li><b>Clients, tasks and team.</b> Sales stages, labels, tasks with document checklists (e.g. notarial deed) and drag-and-drop by day. Role-based accounts, ready for an assistant or another office with its own branding.</li>
-              </ul>
-            </div>
-          </div>
+          </details>
         </div>
         <div class="case-block">
           <h3>Social media</h3>
-          <p>The agent has no time for Instagram, so I prepare post proposals for him. I started by analysing real estate and personal finance accounts: which reels and carousels people save and send to friends, and which ones go unnoticed. That became a set of content rules and a run of posts: carousels with real deed prices and developers' price lists for specific Warsaw neighbourhoods, guides for buyers and reel scripts. Each post comes with a caption, hashtags and a preview of how it will look on a phone. Numbers come only from data, never from guesswork.</p>
+          <p>I also prepare his Instagram posts. First I looked at which industry posts people save and share. Now that drives carousels with real prices for specific Warsaw neighbourhoods. Every number comes from data.</p>
           <div class="posts">
             <img src="../crm/img/post-ceny.jpg" width="540" height="615" loading="lazy" alt="Carousel cover (in Polish): How much does a square metre in Warsaw really cost? Not asking prices, prices from notarial deeds.">
             <img src="../crm/img/post-pytania.jpg" width="540" height="615" loading="lazy" alt="Carousel cover (in Polish): 5 questions to ask before you sign a contract with a developer.">
@@ -233,9 +267,7 @@
     <header><h2>Hi, I'm Kacper</h2></header>
     <div class="sect-body about-text">
       <p class="lead">I'm a data scientist. By day I work with data at a global corporation, and I'm growing as an AI engineer, deploying AI models in production environments.</p>
-      <p>My background is in Big Data, quantitative methods and IT. I combine technical skills with business understanding: before I write a line of code, I want to know how your company makes money and what will genuinely save you time.</p>
-      <p>Outside my day job I built, and keep developing, a CRM with a voice assistant that a real estate agent in Warsaw uses every day: from voice notes and SMS reminders to market data, valuations and PDF offers. I also prepare his Instagram posts, built on data from that CRM. It shows me how such tools hold up in real work.</p>
-      <p>I bring enterprise standards of quality and data security to small and medium businesses, in a simpler and more approachable form.</p>
+      <p>My background is in Big Data, quantitative methods and IT. Outside my day job I build a CRM that a real estate agent in Warsaw uses every day, so I know how these tools hold up in real work.</p>
       <dl class="facts">
         <div><dt>Education</dt><dd>Big Data, quantitative methods, IT</dd></div>
         <div><dt>Work</dt><dd>Data Scientist in a large organisation</dd></div>
