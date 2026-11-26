@@ -120,12 +120,33 @@ header.top {
 .memo { margin: 0; background: var(--sheet); border: 1px solid var(--rule); padding: 28px 30px 26px; }
 .memo-label { font-size: .9rem; color: var(--ink-2); margin: 0 0 12px; display: flex; justify-content: space-between; gap: 12px; }
 .memo-quote { font-size: 1.12rem; line-height: 1.55; margin: 0 0 26px; }
-.memo-quote mark { background: var(--marker); color: var(--marker-ink); padding: .05em .15em; border-radius: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.memo-quote mark { background: var(--marker); color: var(--marker-ink); padding: .05em .15em; margin: 0 -.15em; border-radius: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .record { margin: 0; border-top: 2px solid var(--rule-strong); }
 .record div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: .98rem; }
 .record dt { color: var(--ink-2); }
 .record dd { margin: 0; font-weight: 600; }
 .memo figcaption { font-size: .88rem; color: var(--ink-2); margin-top: 16px; }
+
+/* The one orchestrated moment (a CSS take on Magic UI's Highlighter):
+   on load the marker sweeps over each spoken phrase in turn, and the matching
+   field of the client record fills in as the stroke finishes. The base styles
+   are the end state, so reduced motion simply shows the finished note. */
+@media (prefers-reduced-motion: no-preference) {
+  .memo-quote mark {
+    background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 0 / 100% 100%;
+    box-decoration-break: slice; -webkit-box-decoration-break: slice;
+    animation: marker-sweep .6s cubic-bezier(.3, .7, .4, 1) both;
+  }
+  .record dd { animation: field-fill .35s ease-out both; }
+  .memo-quote mark:nth-of-type(1), .record div:nth-child(1) dd { --t: .5s; }
+  .memo-quote mark:nth-of-type(2), .record div:nth-child(2) dd { --t: 1.25s; }
+  .memo-quote mark:nth-of-type(3), .record div:nth-child(3) dd { --t: 2s; }
+  .memo-quote mark:nth-of-type(4), .record div:nth-child(4) dd { --t: 2.75s; }
+  .memo-quote mark { animation-delay: var(--t); }
+  .record dd { animation-delay: calc(var(--t) + .5s); }
+}
+@keyframes marker-sweep { from { background-size: 0% 100%; } }
+@keyframes field-fill { from { opacity: 0; } }
 
 /* Sections: title in the margin, content on the right */
 section { padding: 88px 0; border-top: 1px solid var(--rule); }
