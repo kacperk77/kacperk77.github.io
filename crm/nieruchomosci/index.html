@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CRM dla agentów nieruchomości, który uzupełnia się sam</title>
+<title>Kacper Kalinowski: CRM dla agentów nieruchomości</title>
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<meta name="description" content="Zapytania z Otodom, e-maile, telefony, SMS-y i spotkania z Kalendarza Google same trafiają do historii klienta. CRM przypomina, co zrobić, a Ty dopowiadasz głosem tylko to, co masz w głowie. Wdrożenie robię za Ciebie.">
-<meta property="og:title" content="CRM, który uzupełnia się sam. Ty zajmujesz się klientem.">
+<meta name="description" content="Jestem Kacper, data scientist z Warszawy. Buduję dla agentów nieruchomości narzędzia, które same zbierają, porządkują i przypominają: CRM, który uzupełnia się sam, automatyczne przypomnienia SMS, dane o rynku Warszawy i posty na Instagram.">
+<meta property="og:title" content="Kacper Kalinowski: narzędzia dla agentów nieruchomości">
 <meta property="og:description" content="CRM dla agentów nieruchomości: zapytania z Otodom, e-maile, telefony, SMS-y i spotkania same trafiają do historii klienta, a aplikacja przypomina, co zrobić.">
 <meta property="og:image" content="img/poster.jpg">
 <meta property="og:locale" content="pl_PL">
@@ -211,6 +211,13 @@ footer a { color: var(--ink-2); }
 .voice-push span { opacity: .75; font-size: .85rem; }
 .voice-card { background: var(--surface-2); padding: 10px 14px; border-radius: 10px; display: flex; justify-content: space-between; gap: 12px; }
 .voice-card em { font-style: normal; color: var(--accent); font-weight: 600; white-space: nowrap; }
+
+/* Kim jestem */
+.portrait-big { display: block; width: min(360px, 100%); max-width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; margin: 0 auto; border-radius: var(--radius); border: 1px solid var(--line); }
+.crm-intro { border-top: 1px solid var(--line); }
+.crm-intro .hero-grid, .crm-intro.hero-grid { align-items: center; }
+.kicker { font-size: .85rem; font-weight: 700; color: var(--accent); margin: 0 0 8px; }
+.feature a { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -219,8 +226,9 @@ footer a { color: var(--ink-2); }
   <div class="wrap nav">
     <a class="brand" href="../../"><img class="brand-mark" src="../../favicon.svg" width="28" height="28" alt="">Kacper Kalinowski <span class="brand-text">CRM dla agentów nieruchomości</span></a>
     <nav class="nav-links" aria-label="Sekcje">
-      <a href="#jak-to-dziala">Jak to działa</a>
-      <a href="#funkcje">Funkcje</a>
+      <a href="#jak-pracuje">Jak pracuję</a>
+      <a href="#co-moge">Co mogę zrobić</a>
+      <a href="#crm">CRM</a>
       <a href="#cena">Cena</a>
       <a href="#pytania">Pytania</a>
     </nav>
@@ -233,14 +241,65 @@ footer a { color: var(--ink-2); }
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>CRM, który uzupełnia się sam. Ty zajmujesz się klientem.</h1>
+      
+      <h1>Pomagam agentom nieruchomości odzyskać czas dla klientów.</h1>
+      <p class="lead">Cześć, jestem Kacper. Jestem data scientistem z Warszawy, absolwentem SGH. Na co dzień pracuję z danymi w dużej organizacji, a po godzinach buduję narzędzia dla agentów nieruchomości: takie, które same zbierają, porządkują i przypominają, żeby wieczorem niczego nie przepisywać. Najlepszy dowód to CRM, z którego codziennie korzysta agent w Warszawie i który rozwijam razem z nim.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="mailto:kacper.kalinowski771@gmail.com?subject=Rozmowa%20(20%20min)">Umów 20 minut rozmowy</a>
+        <a class="btn btn-ghost" href="#co-moge">Zobacz, co mogę zrobić</a>
+      </div>
+      <ul class="trust">
+        <li>SGH: metody ilościowe (MIESI) i Big Data</li>
+        <li>Data scientist w dużej organizacji</li>
+        <li>Warszawa, zdalnie i na miejscu</li>
+      </ul>
+    </div>
+    <div>
+      <img class="portrait-big" src="../../img/kacper.jpg" width="480" height="600" alt="Kacper Kalinowski">
+    </div>
+  </div>
+</section>
+
+<section id="jak-pracuje" class="alt">
+  <div class="wrap">
+    <h2>Na czym mi zależy</h2>
+    <div class="features">
+      <div class="feature"><h3>Zaczynam od Twojej pracy</h3><p>Najpierw pytam, jak pracujesz, gdzie tracisz czas i z czego już korzystasz. Technologia jest na końcu.</p></div>
+      <div class="feature"><h3>Robię to za Ciebie</h3><p>Wdrożenie, podłączenie Gmaila, kalendarza i telefonu, krótkie szkolenie. Ty się logujesz i pracujesz.</p></div>
+      <div class="feature"><h3>Uczciwie o liczbach</h3><p>Nie obiecuję wymyślonych oszczędności. Mówię, co działa, czego jeszcze nie ma i skąd biorą się dane.</p></div>
+      <div class="feature"><h3>Dane klientów pod kontrolą</h3><p>Serwery w UE, każde biuro widzi tylko swoje dane, umowa powierzenia przetwarzania z każdym biurem.</p></div>
+      <div class="feature"><h3>Małe kroki</h3><p>Zaczynamy od jednej rzeczy, która działa od pierwszego dnia. Kolejne dokładamy, gdy pierwsza się sprawdzi.</p></div>
+      <div class="feature"><h3>Zostaję po wdrożeniu</h3><p>Jestem w Warszawie. Gdy czegoś brakuje, dobudowuję to. Tak powstała większość funkcji mojego CRM: z próśb agenta, który go używa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="co-moge">
+  <div class="wrap">
+    <h2>Narzędzia, które pracują, gdy Ty jesteś u klienta</h2>
+    <div class="features">
+      <div class="feature"><h3>CRM, który uzupełnia się sam</h3><p>Zapytania z Otodom, e-maile, telefony i spotkania same trafiają do historii klienta. <a href="#crm">Szczegóły niżej</a>.</p></div>
+      <div class="feature"><h3>Przypomnienia bez dzwonienia</h3><p>SMS z potwierdzeniem spotkania, plan dnia rano, lista klientów, z którymi dawno nie było kontaktu.</p></div>
+      <div class="feature"><h3>Dane o rynku Warszawy</h3><p>Ceny z aktów notarialnych, oferta około 50 deweloperów na mapie i wycena dla sprzedającego w PDF.</p></div>
+      <div class="feature"><h3>Posty na Instagram z danych</h3><p>Karuzele z cenami dla Twojej dzielnicy albo okolicy stacji metra, z mapą i gotowym opisem.</p></div>
+      <div class="feature"><h3>Oferty i dokumenty</h3><p>Oferta PDF z logo Twojego biura, dane do umowy przedwstępnej przez bezpieczny link z kodem SMS.</p></div>
+      <div class="feature"><h3>Coś na miarę</h3><p>Masz powtarzalną czynność, która zjada Ci czas? Na rozmowie sprawdzę, czy da się ją zautomatyzować.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="crm" class="crm-intro">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Mój główny produkt</p>
+      <h2>CRM, który uzupełnia się sam. Ty zajmujesz się klientem.</h2>
       <p class="lead">Zapytania z Otodom, e-maile, telefony, SMS-y i spotkania z Kalendarza Google same trafiają do historii klienta. Aplikacja przypomina, co trzeba zrobić, a Ty dopowiadasz głosem tylko to, co masz w głowie. Wieczorem niczego nie przepisujesz.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="mailto:kacper.kalinowski771@gmail.com?subject=Prezentacja%20CRM%20(20%20min)">Umów 20-minutową prezentację</a>
         <a class="btn btn-ghost" href="#film">Zobacz film (1,5 min)</a>
       </div>
       <ul class="trust">
-        <li>Używany na co dzień przez agenta w Warszawie</li>
+        <li>Codziennie używa go agent w Warszawie</li>
         <li>Wdrożenie robię za Ciebie</li>
         <li>30 dni gwarancji zwrotu</li>
       </ul>
@@ -461,8 +520,8 @@ footer a { color: var(--ink-2); }
 <section>
   <div class="wrap">
     <div class="final">
-      <h2>Zobacz go na swoich przykładach</h2>
-      <p>20 minut online. Pokażę, jak zapytanie z Otodom zamienia się w zadanie, jak klient potwierdza spotkanie SMS-em i jak wygląda historia klienta, której nikt nie pisał. Bez zobowiązań.</p>
+      <h2>Porozmawiajmy 20 minut</h2>
+      <p>Online albo na miejscu w Warszawie. Opowiesz, jak pracujesz, a ja pokażę, jak zapytanie z Otodom zamienia się w zadanie, jak klient potwierdza spotkanie SMS-em i jak wygląda historia klienta, której nikt nie pisał. Bez zobowiązań.</p>
       <div class="ctas" style="justify-content:center;margin-bottom:0">
         <a class="btn btn-primary" href="mailto:kacper.kalinowski771@gmail.com?subject=Prezentacja%20CRM%20(20%20min)">Umów prezentację</a>
       </div>
