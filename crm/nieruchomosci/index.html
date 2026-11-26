@@ -73,7 +73,14 @@ header.top { position: sticky; top: 0; z-index: 10; background: var(--bg); borde
 .nav-links { display: flex; gap: 22px; margin-left: auto; }
 .nav-links a { color: var(--ink-2); text-decoration: none; font-size: .95rem; font-weight: 500; }
 .nav-links a:hover { color: var(--ink); }
-@media (max-width: 860px) { .nav-links { display: none; } .nav .btn { margin-left: auto; } }
+@media (max-width: 860px) {
+  html { scroll-padding-top: 104px; }
+  .wrap.nav { flex-wrap: wrap; align-content: flex-start; height: auto; gap: 0 14px; padding-top: 12px; }
+  .nav .btn { margin-left: auto; }
+  .nav-links { order: 3; flex: 1 0 100%; margin: 0; gap: 22px; overflow-x: auto; scrollbar-width: none; white-space: nowrap; padding: 10px 0 11px; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a:last-child { padding-right: 32px; }
+}
 @media (max-width: 520px) { .brand-text { display: none; } }
 
 /* Buttons */
