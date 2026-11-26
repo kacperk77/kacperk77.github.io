@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CRM dla agentów nieruchomości: notatki głosem, SMS</title>
+<title>CRM dla agentów nieruchomości, który uzupełnia się sam</title>
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<meta name="description" content="Notatka głosowa po spotkaniu, potwierdzenia SMS i ceny transakcyjne z Warszawy w jednej aplikacji na telefon. Umów 20-minutową prezentację.">
+<meta name="description" content="Zapytania z Otodom, e-maile, telefony, SMS-y i spotkania z Kalendarza Google same trafiają do historii klienta. CRM przypomina, co zrobić, a Ty dopowiadasz głosem tylko to, co masz w głowie. Wdrożenie robię za Ciebie.">
 <meta property="og:title" content="Mówisz 30 sekund po spotkaniu. CRM pamięta resztę.">
 <meta property="og:description" content="CRM dla agentów nieruchomości z Warszawy: notatki głosem, potwierdzenia spotkań SMS-em, ceny transakcyjne i oferta deweloperów.">
 <meta property="og:image" content="img/poster.jpg">
@@ -198,6 +198,19 @@ footer a { color: var(--ink-2); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; }
 .brand-mark { display: block; flex: none; border-radius: 7px; }
+
+/* Historia obsługi (przykład) i notatka po spotkaniu */
+.feed { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 2px solid var(--line); display: grid; gap: 14px; }
+.feed li { position: relative; display: grid; gap: 2px; font-size: .95rem; }
+.feed li::before { content: ""; position: absolute; left: -25px; top: .35em; width: 12px; height: 12px; border-radius: 50%; background: var(--surface-2); border: 2px solid var(--line); }
+.feed li.mine::before { background: var(--accent); border-color: var(--accent); }
+.feed span { color: var(--ink-2); }
+.feed em { font-style: normal; font-size: .8rem; color: var(--accent); font-weight: 600; }
+.voice { max-width: 340px; margin: 0 auto; display: grid; gap: 10px; font-size: .95rem; }
+.voice-push { background: var(--ink); color: var(--bg); padding: 12px 14px; border-radius: 14px; display: grid; gap: 2px; }
+.voice-push span { opacity: .75; font-size: .85rem; }
+.voice-card { background: var(--surface-2); padding: 10px 14px; border-radius: 10px; display: flex; justify-content: space-between; gap: 12px; }
+.voice-card em { font-style: normal; color: var(--accent); font-weight: 600; white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -220,8 +233,8 @@ footer a { color: var(--ink-2); }
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>Mówisz 30 sekund po spotkaniu. CRM pamięta resztę.</h1>
-      <p class="lead">Po oglądaniu nagrywasz w aucie, co ustaliłeś. Aplikacja sama zapisuje notatkę przy kliencie, tworzy zadania i spotkania w Kalendarzu Google. Klienci potwierdzają spotkania, odpisując na SMS. Nie piszesz i nie obdzwaniasz.</p>
+      <h1>CRM, który uzupełnia się sam. Ty zajmujesz się klientem.</h1>
+      <p class="lead">Zapytania z Otodom, e-maile, telefony, SMS-y i spotkania z Kalendarza Google same trafiają do historii klienta. Aplikacja przypomina, co trzeba zrobić, a Ty dopowiadasz głosem tylko to, co masz w głowie. Wieczorem niczego nie przepisujesz.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="mailto:kacper.kalinowski771@gmail.com?subject=Prezentacja%20CRM%20(20%20min)">Umów 20-minutową prezentację</a>
         <a class="btn btn-ghost" href="#film">Zobacz film (1,5 min)</a>
@@ -233,7 +246,7 @@ footer a { color: var(--ink-2); }
       </ul>
     </div>
     <div>
-      <div class="phone"><img src="img/spotkanie.png" width="375" height="812" alt="Karta spotkania: klientka potwierdziła termin odpowiedzią na SMS, poniżej krótki brief przed spotkaniem"></div>
+      <div class="phone"><img src="img/nieruchomosci.png" width="375" height="812" alt="Plan dnia agenta: spotkania potwierdzone przez klientów i zadania na dziś, bez ręcznego wpisywania"></div>
       <p class="caption">Ekran z aplikacji, dane fikcyjne</p>
     </div>
   </div>
@@ -241,18 +254,18 @@ footer a { color: var(--ink-2); }
 
 <section class="alt">
   <div class="wrap center">
-    <h2>Najwięcej ustaleń ginie między jednym spotkaniem a drugim</h2>
+    <h2>Twój dzień jest w pięciu miejscach naraz</h2>
     <div class="pain">
-      <div><strong>„Co ja mu obiecałem?”</strong><p class="muted">Pięć oglądań dziennie, telefony w aucie, a notatki w głowie, w zeszycie albo nigdzie.</p></div>
-      <div><strong>Obdzwanianie z potwierdzeniami</strong><p class="muted">Dzień przed każdym spotkaniem dzwonisz, żeby sprawdzić, czy klient na pewno przyjdzie.</p></div>
-      <div><strong>Wieczór przy laptopie</strong><p class="muted">Przepisywanie notatek do programu, który na telefonie jest niewygodny.</p></div>
+      <div><strong>„Odpisałem mu?”</strong><p class="muted">Zapytania z Otodom i e-maile w skrzynce, SMS-y w telefonie, spotkania w kalendarzu, ustalenia w głowie. Każde w innym miejscu.</p></div>
+      <div><strong>Program, który trzeba karmić</strong><p class="muted">Zwykły CRM działa dopiero wtedy, gdy wszystko do niego przepiszesz. Po tygodniu nikt tego nie robi.</p></div>
+      <div><strong>Klienci, którzy stygną</strong><p class="muted">Nikt nie przypomina, że z kimś od trzech tygodni nie rozmawiałeś albo że klient nie potwierdził jutrzejszego spotkania.</p></div>
     </div>
   </div>
 </section>
 
 <section id="film">
   <div class="wrap center">
-    <h2>Jedno nagranie: notatka, zadanie, spotkanie i SMS</h2>
+    <h2>Zobacz aplikację w 1,5 minuty</h2>
     <p class="lead">Prawdziwa aplikacja na biurze testowym, bez montażu funkcji. Dane klientów są wymyślone.</p>
     <div class="video-box">
       <video controls playsinline preload="none" poster="img/poster.jpg">
@@ -267,11 +280,11 @@ footer a { color: var(--ink-2); }
 
 <section id="jak-to-dziala" class="alt">
   <div class="wrap">
-    <h2>Mówisz, aplikacja porządkuje, Ty zajmujesz się klientem</h2>
+    <h2>Zapisuje się samo, przypomina samo, Ty dodajesz resztę</h2>
     <div class="steps">
-      <div class="step"><h3>Nagrywasz</h3><p>Po spotkaniu albo rozmowie jedno dotknięcie czerwonego przycisku i mówisz, jak koledze z biura. Także w aucie, przez Bluetooth.</p></div>
-      <div class="step"><h3>CRM zapisuje</h3><p>Notatka z potrzebami i budżetem klienta trafia do jego historii. Zadania i spotkania tworzą się same. Czego nie powiedziałeś, zostaje puste.</p></div>
-      <div class="step"><h3>Ty zatwierdzasz</h3><p>„Przełożył na sobotę”, „wysłałem ofertę”, „napisz Annie, że…”: zmiany i szkice wiadomości czekają na Twoje jedno kliknięcie.</p></div>
+      <div class="step"><h3>Zapisuje się samo</h3><p>Zapytania z Otodom, e-maile bez odpowiedzi, telefony i SMS-y z klientami, spotkania z Kalendarza Google i Twoje ogłoszenia z Otodom trafiają do CRM bez przepisywania.</p></div>
+      <div class="step"><h3>Przypomina samo</h3><p>Rano plan dnia, przed spotkaniem streszczenie klienta, w poniedziałek lista klientów bez kontaktu. Klient potwierdza spotkanie SMS-em, a status zmienia się sam.</p></div>
+      <div class="step"><h3>Ty dodajesz to, co w głowie</h3><p>Po spotkaniu telefon przypomina: nagraj notatkę. Mówisz kilkanaście sekund, a CRM zapisuje ustalenia, zadania i propozycję spotkania. Każdą zmianę zatwierdzasz jednym dotknięciem.</p></div>
     </div>
   </div>
 </section>
@@ -280,17 +293,25 @@ footer a { color: var(--ink-2); }
   <div class="wrap">
     <div class="pillar">
       <div>
-        <h2>Cała historia klienta w jednym miejscu</h2>
+        <h2>Historia klienta, której nie musisz pisać</h2>
         <ul>
-          <li>Nagrania, spotkania, notatki, połączenia, SMS-y i e-maile z klientem na jednej osi czasu</li>
-          <li>Rano powiadomienie „Plan na dziś” ze spotkaniami i zadaniami, a po spotkaniu przypomnienie, żeby nagrać notatkę</li>
-          <li>Przed spotkaniem „Przygotuj mnie”: krótkie streszczenie, co klient mówił i co mu obiecałeś</li>
-          <li>Lista klientów, z którymi dawno nie było kontaktu</li>
-          <li>Zapytania z Otodom od razu jako zadania przy właściwej ofercie, z powiadomieniem na telefon</li>
-          <li>E-maile, na które nie odpisałeś od ponad doby, też trafiają na listę zadań</li>
+          <li>Zapytanie z Otodom od razu jako zadanie przy właściwej ofercie, z powiadomieniem na telefon; jedno dotknięcie otwiera odpowiedź w Gmailu</li>
+          <li>E-mail, na który nie odpisałeś od ponad doby, trafia na listę zadań i znika z niej, gdy odpowiesz</li>
+          <li>Spotkania z Kalendarza Google przypisane do klientów, w obie strony: co dodasz w CRM, jest też w kalendarzu</li>
+          <li>Połączenia i SMS-y z klientami w ich historii, bez wpisywania (Android)</li>
+          <li>Twoje ogłoszenia z Otodom codziennie w „Moich ofertach”, ze zmianami cen</li>
         </ul>
       </div>
-      <div class="pillar-visual"><div class="phone" style="width:min(250px,80%)"><img src="img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="Plan dnia agenta: spotkania z potwierdzeniem i zadania na dziś"></div></div>
+      <div class="pillar-visual" aria-label="Przykład historii obsługi klienta">
+        <ol class="feed">
+          <li><b>Zapytanie z Otodom</b><span>Bemowo, 2 pokoje: „Czy mieszkanie jest aktualne?”</span><em>z Gmaila</em></li>
+          <li><b>Połączenie wychodzące</b><span>4 min</span><em>z telefonu</em></li>
+          <li><b>SMS od klienta</b><span>„Czwartek o 17 mi pasuje”</span><em>z telefonu</em></li>
+          <li><b>Spotkanie</b><span>czwartek 17:00, Powstańców Śląskich</span><em>z Kalendarza Google</em></li>
+          <li class="mine"><b>Notatka</b><span>budżet 750 tys., kredyt w PKO, chce balkon</span><em>Twoje 15 sekund głosem</em></li>
+        </ol>
+        <p class="caption">Przykład, dane fikcyjne. Ręcznie dodana jest tylko notatka.</p>
+      </div>
     </div>
 
     <div class="pillar flip">
@@ -302,27 +323,38 @@ footer a { color: var(--ink-2); }
         </div>
       </div>
       <div>
-        <h2>Klienci potwierdzają spotkania sami</h2>
+        <h2>Aplikacja pilnuje terminów za Ciebie</h2>
         <ul>
-          <li>SMS z przypomnieniem przed spotkaniem, z numeru, na który klient może odpisać</li>
-          <li>CRM czyta odpowiedź: potwierdzone, inny termin albo odwołane, i zmienia status</li>
+          <li>Rano powiadomienie „Plan na dziś”: spotkania, zadania na dziś i zaległe</li>
+          <li>Klient dostaje SMS z przypomnieniem i odpisuje TAK, ZMIANA lub NIE; CRM sam zmienia status spotkania</li>
           <li>Powiadomienie dostajesz tylko, gdy coś się zmienia albo klient nie odpisał</li>
-          <li>Spotkania zsynchronizowane z Kalendarzem Google, z adresem do nawigacji</li>
+          <li>Przed spotkaniem „Przygotuj mnie”: co klient mówił i co mu obiecałeś, także czytane na głos</li>
+          <li>W poniedziałek lista klientów, z którymi dawno nie było kontaktu</li>
         </ul>
       </div>
     </div>
 
     <div class="pillar">
       <div>
-        <h2>Twarde dane o rynku Warszawy</h2>
+        <h2>Dopowiadasz tylko to, co masz w głowie</h2>
         <ul>
-          <li>Ceny transakcyjne z aktów notarialnych (Rejestr Cen Nieruchomości) dla dzielnicy, ulicy, budynku</li>
-          <li>Oferta deweloperów na mapie, z cenami, zmianami cen, dostępnością lokali i tempem sprzedaży; „Nie przegap” zbiera nowe inwestycje i obniżki</li>
-          <li>Wycena dla sprzedającego z PDF do wysłania właścicielom</li>
-          <li>„Dobierz inwestycje” pod budżet i dzielnice Twojego klienta</li>
-          <li>Oferta PDF z logo Twojego biura albo w wersji bez nazwy, dla innych biur</li>
+          <li>Po spotkaniu powiadomienie „Nagraj notatkę”: jedno dotknięcie i mówisz, także w aucie</li>
+          <li>Ustalenia trafiają do historii klienta; czego nie powiedziałeś, zostaje puste</li>
+          <li>„Przełożył na sobotę”, „wysłałem ofertę”, „napisz Annie, że…”: zmiany i szkice wiadomości czekają na Twoje jedno dotknięcie</li>
+          <li>Wolisz pisać? Notatka przy kliencie to jedna linijka</li>
         </ul>
       </div>
+      <div class="pillar-visual" aria-label="Przykład: powiadomienie po spotkaniu i co powstało z notatki">
+        <div class="voice">
+          <div class="voice-push"><b>Koniec spotkania: Anna Nowak</b><span>Dotknij, żeby nagrać notatkę</span></div>
+          <div class="voice-card">Zadanie: wysłać ofertę Bemowo <em>jutro</em></div>
+          <div class="voice-card">Spotkanie: czwartek 17:00 <em>Dodaj do kalendarza</em></div>
+          <div class="voice-card">Etap klienta: Oglądanie <em>Zapisz</em></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillar flip">
       <div class="pillar-visual">
         <div class="stats">
           <div class="stat"><b>~50</b><span>deweloperów z Warszawy, cenniki aktualizowane co 1-2 dni</span></div>
@@ -330,6 +362,16 @@ footer a { color: var(--ink-2); }
           <div class="stat"><b>~69 tys.</b><span>transakcji mieszkań z aktów z ostatnich 3 lat</span></div>
           <div class="stat"><b>18</b><span>dzielnic z medianą cen i zmianą rok do roku</span></div>
         </div>
+      </div>
+      <div>
+        <h2>Gdy jedziesz do klienta, masz dane o Warszawie</h2>
+        <ul>
+          <li>Ceny transakcyjne z aktów notarialnych (Rejestr Cen Nieruchomości) dla dzielnicy, ulicy, budynku</li>
+          <li>Oferta deweloperów na mapie, z cenami, zmianami cen i tempem sprzedaży</li>
+          <li>Wycena dla sprzedającego z PDF do wysłania właścicielom</li>
+          <li>„Dobierz inwestycje” pod budżet i dzielnice Twojego klienta</li>
+          <li>Oferta PDF z logo Twojego biura albo w wersji bez nazwy, dla innych biur</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -340,7 +382,7 @@ footer a { color: var(--ink-2); }
     <div class="note">
       <div>
         <h3>Masz już program do ofert? Zostaje.</h3>
-        <p class="muted">Ten CRM nie zastępuje eksportu ogłoszeń na portale. Działa obok: notuje rozmowy, pilnuje spotkań i daje dane o rynku. Niczego nie przenosisz i nie zmieniasz sposobu pracy z ofertami.</p>
+        <p class="muted">Ten CRM nie zastępuje eksportu ogłoszeń na portale. Działa obok: zbiera zapytania, e-maile, telefony i spotkania przy kliencie, pilnuje terminów i daje dane o rynku. Niczego nie przenosisz i nie zmieniasz sposobu pracy z ofertami.</p>
       </div>
     </div>
   </div>
@@ -355,7 +397,7 @@ footer a { color: var(--ink-2); }
       <div class="feature"><h3>Posty na Instagram</h3><p>Wybierasz dzielnicę, osiedle albo stację metra, a CRM składa karuzelę z cenami z aktów lub cennikami deweloperów, mapą okolicy i gotowym opisem.</p></div>
       <div class="feature"><h3>Formularz danych klienta</h3><p>Dane do umowy przedwstępnej i aktu przez bezpieczny link z kodem SMS. PESEL zaszyfrowany. Eksport do PDF i Worda.</p></div>
       <div class="feature"><h3>Połączenia i SMS z telefonu</h3><p>Rozmowy i SMS-y z klientami w ich historii. Numer z ostatniego połączenia jednym kliknięciem (Android).</p></div>
-      <div class="feature"><h3>Zadania</h3><p>Z nagrań, z e-maili bez odpowiedzi i ręcznie. Lista dokumentów do aktu notarialnego jako gotowy szablon.</p></div>
+      <div class="feature"><h3>Zadania</h3><p>Z zapytań Otodom, z e-maili bez odpowiedzi, z nagrań i ręcznie. Lista dokumentów do aktu notarialnego jako gotowy szablon.</p></div>
       <div class="feature"><h3>Twoja marka i zespół</h3><p>Logo i kolory Twojego biura. Asystent albo kolejny agent dostaje własne konto i uprawnienia.</p></div>
     </div>
   </div>
@@ -364,7 +406,7 @@ footer a { color: var(--ink-2); }
 <section id="cena" class="alt">
   <div class="wrap center">
     <h2>Prosto: jedno biuro, jeden abonament</h2>
-    <p class="lead">Jedna transakcja, której nie stracisz przez zapomniany telefon, pokrywa lata abonamentu.</p>
+    <p class="lead">Jedna transakcja, której nie stracisz przez zapytanie bez odpowiedzi albo zapomniany telefon, pokrywa lata abonamentu.</p>
     <div class="prices">
       <div class="price featured">
         <span class="badge">Dla pierwszych 10 biur</span>
@@ -403,8 +445,9 @@ footer a { color: var(--ink-2); }
   <div class="wrap">
     <h2 class="center">Najczęściej pytacie o to</h2>
     <div class="faq">
-      <details><summary>Czy muszę zrezygnować z obecnego programu?</summary><p>Nie. CRM działa obok programu do ofert. Notuje rozmowy, pilnuje spotkań i daje dane o rynku; ogłoszenia dalej eksportujesz tak, jak dziś.</p></details>
-      <details><summary>Ile czasu zajmuje start?</summary><p>Wdrożenie robię za Ciebie w ciągu tygodnia. Od Ciebie potrzebuję około 30 minut na pokazanie, jak nagrywać i gdzie co jest.</p></details>
+      <details><summary>Czy muszę zrezygnować z obecnego programu?</summary><p>Nie. CRM działa obok programu do ofert. Zbiera zapytania, e-maile, telefony i spotkania przy kliencie, pilnuje terminów i daje dane o rynku; ogłoszenia dalej eksportujesz tak, jak dziś.</p></details>
+      <details><summary>Co muszę mieć, żeby CRM uzupełniał się sam?</summary><p>Gmail albo Google Workspace z Kalendarzem Google, ogłoszenia na Otodom i najlepiej telefon z Androidem. Na iPhonie działa wszystko oprócz automatycznego zapisu połączeń i SMS-ów. Podłączenie robię za Ciebie przy wdrożeniu.</p></details>
+      <details><summary>Ile czasu zajmuje start?</summary><p>Wdrożenie robię za Ciebie w ciągu tygodnia. Od Ciebie potrzebuję około 30 minut: podłączamy Gmaila, kalendarz i telefon, a ja pokazuję, gdzie co jest.</p></details>
       <details><summary>Czy działa na iPhonie?</summary><p>Tak, na Androidzie i iPhonie, a także na laptopie. Tylko automatyczny zapis połączeń i SMS-ów z telefonu działa wyłącznie na Androidzie.</p></details>
       <details><summary>Czy nagrywacie rozmowy z klientami?</summary><p>Nie. Nagrywasz tylko własne podsumowanie po rozmowie. Nagranie jest przepisywane na tekst i od razu kasowane.</p></details>
       <details><summary>A jeśli AI coś źle zrozumie albo wymyśli?</summary><p>Czego nie powiedziałeś, zostaje puste. Notatkę możesz poprawić, a zmiany w zadaniach, spotkaniach i danych klienta zatwierdzasz sam jednym kliknięciem.</p></details>
@@ -419,7 +462,7 @@ footer a { color: var(--ink-2); }
   <div class="wrap">
     <div class="final">
       <h2>Zobacz go na swoich przykładach</h2>
-      <p>20 minut online. Pokażę nagrywanie na żywo, potwierdzenie SMS i ceny transakcyjne dla dzielnicy, w której działasz. Bez zobowiązań.</p>
+      <p>20 minut online. Pokażę, jak zapytanie z Otodom zamienia się w zadanie, jak klient potwierdza spotkanie SMS-em i jak wygląda historia klienta, której nikt nie pisał. Bez zobowiązań.</p>
       <div class="ctas" style="justify-content:center;margin-bottom:0">
         <a class="btn btn-primary" href="mailto:kacper.kalinowski771@gmail.com?subject=Prezentacja%20CRM%20(20%20min)">Umów prezentację</a>
       </div>
