@@ -385,3 +385,10 @@ footer a { color: var(--ink-2); }
   .brand { font-size: .95rem; }
   .nav .btn-sm { padding: 6px 9px; font-size: .8rem; }
 }
+
+/* Hero: who I am */
+.hello { font-weight: 700; color: var(--ink-2); margin: 0 0 14px; }
+.hero-photo { margin: 0; justify-self: center; width: min(380px, 100%); }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; background: var(--rule); }
+.hero h1 { max-width: 15em; font-size: clamp(2.1rem, 3.9vw, 3.4rem); }
+@media (max-width: 900px) { .hero-photo { width: min(220px, 60%); justify-self: start; } }
