@@ -177,12 +177,11 @@ section.alt { background: transparent; }
 /* Icons: one stroke set drawn for this site (sprite at the top of each page).
    Grey on problems, accent on what I offer. */
 .ic {
-  display: block; box-sizing: content-box; width: 24px; height: 24px; padding: 10px;
-  fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;
-  color: var(--accent); background: color-mix(in srgb, var(--accent) 11%, transparent); border-radius: 10px;
-  margin-bottom: 16px;
+  display: block; width: 28px; height: 28px; margin-bottom: 14px;
+  fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  color: var(--accent);
 }
-.tiles-quiet .ic { color: var(--ink-2); background: color-mix(in srgb, var(--ink-2) 12%, transparent); }
+.tiles-quiet .ic { color: var(--ink-2); }
 
 /* Icon tiles (problems, services, case summary) */
 .tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px 36px; }
@@ -192,8 +191,13 @@ section.alt { background: transparent; }
 .tiles li { border-top: 2px solid var(--rule-strong); padding-top: 24px; }
 .tiles h3 { font-size: 1.12rem; margin-bottom: .35em; }
 .tiles p { margin: 0; color: var(--ink-2); font-size: .98rem; max-width: 30em; }
+/* Problems: quieter than the offer, thin rules and the icon beside the title */
+.tiles-quiet li { border-top: 1px solid var(--rule); padding-top: 20px; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: center; align-content: start; }
+.tiles-quiet .ic { width: 22px; height: 22px; margin: 0; }
+.tiles-quiet h3 { margin: 0; font-size: 1.05rem; }
+.tiles-quiet p { grid-column: 1 / -1; margin-top: 8px; }
 .tiles-compact li { border-top-width: 1px; border-color: var(--rule); padding-top: 18px; }
-.tiles-compact .ic { margin-bottom: 12px; }
+.tiles-compact .ic { margin-bottom: 10px; }
 .who { font-size: .95rem; color: var(--ink-2); margin-bottom: 6px; }
 
 /* Practice: the CRM shown on real screens, plus two smaller examples */
