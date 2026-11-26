@@ -84,7 +84,8 @@ header.top {
   border-bottom: 1px solid var(--rule);
 }
 .nav { display: flex; align-items: center; gap: 28px; min-height: 60px; }
-.brand { font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.brand { font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; color: var(--ink); text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; gap: 10px; }
+.brand-mark { display: block; flex: none; }
 .nav-links { display: flex; gap: 24px; margin-left: auto; }
 .nav-links a { color: var(--ink-2); text-decoration: none; font-size: .95rem; }
 .nav-links a:hover { color: var(--ink); }
@@ -344,6 +345,9 @@ footer a { color: var(--ink-2); }
   .nav { gap: 14px; }
   .nav .btn-sm { padding: 7px 11px; font-size: .86rem; }
   .brand { font-size: 1rem; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 22px; height: 22px; }
+  .wrap.nav { column-gap: 10px; }
   .hero { padding: 48px 0 64px; }
   section { padding: 60px 0; }
   .steps, .facts { grid-template-columns: minmax(0, 1fr); }
