@@ -147,7 +147,7 @@
       </div>
       <figure class="phones">
         <div>
-          <img src="../crm/img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="A real estate agent’s day plan (in Polish): confirmed meetings and today’s tasks">
+          <img src="../crm/img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="A real estate agent’s start screen (in Polish): the next meeting, confirmed by SMS, as a large card above the rest of the day">
           <img src="../crm/img/kredyty.png" width="375" height="812" loading="lazy" alt="Refinancing radar for a mortgage adviser (in Polish): clients a new offer would save money">
           <img src="../crm/img/ubezpieczenia.png" width="375" height="812" loading="lazy" alt="Policies renewing in the next 30 days with premiums (in Polish)">
         </div>
@@ -177,7 +177,7 @@
       <h2>A CRM with a voice assistant, and Instagram posts, for a real estate agent</h2>
     </div>
     <figure class="demo">
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ld-EnDsoVAE?rel=0" title="Real estate CRM demo (in Polish)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <div class="video"><button type="button" class="video-play" data-yt="ld-EnDsoVAE" data-title="Real estate CRM demo (in Polish)" aria-label="Play the CRM demo (8 min, YouTube, in Polish)"><img src="../img/demo-poster.jpg" width="1280" height="720" loading="lazy" alt=""><span class="video-btn" aria-hidden="true">Watch the demo · 8 min</span></button></div>
       <figcaption>An 8-minute walkthrough of the CRM: a voice note after a meeting, tasks, SMS, market data and valuations. In Polish; client data is made up.</figcaption>
     </figure>
     <div class="case">
@@ -209,7 +209,7 @@
                 <h4>Calendar and client contact</h4>
                 <ul class="feature-list">
                   <li><b>Google Calendar and e-mail.</b> Meetings sync both ways and are matched to clients. An Otodom inquiry becomes a task linked to the right listing, with a push notification. E-mails nobody has answered for over a day become tasks too.</li>
-                  <li><b>Today's plan.</b> A morning notification with today's meetings and tasks. The start screen shows today's meetings with directions and overdue tasks to tick off in one tap.</li>
+                  <li><b>Today's plan.</b> A morning notification with today's meetings and tasks. On the start screen the next meeting is a large card in the colour of its status (confirmed, no reply, wants another time) with directions, a call button and the brief. Below it: tasks to tick off in one tap and “What's new”: missed calls, client replies and inquiries from the last 48 hours.</li>
                   <li><b>Client calls and texts.</b> The history of calls and messages with a client's number lands on their page, next to notes, meetings and e-mails. The app also flags clients the agent hasn't spoken to for a while.</li>
                   <li><b>SMS reminders and a pre-meeting brief.</b> The client confirms, reschedules or cancels by replying to the SMS and the app reads the reply on its own. Before the meeting the agent gets a short brief built from the client's history.</li>
                 </ul>
@@ -246,7 +246,7 @@
         <a class="btn btn-ghost" href="crm/">The CRM for agents and advisers</a>
       </div>
       <figure class="shot case-side">
-        <img src="../crm/img/spotkanie.png" width="375" height="812" loading="lazy" alt="App screen (in Polish): the client confirmed the meeting by replying to an SMS, with a short brief before the meeting">
+        <img src="../crm/img/spotkanie.png" width="375" height="812" loading="lazy" alt="App screen (in Polish): SMS sent at 7:00, the client replied at 7:14 and the meeting is confirmed; a short brief below">
         <figcaption>Screen from the app, fictional data</figcaption>
       </figure>
     </div>
@@ -324,5 +324,18 @@
   </div>
 </footer>
 
+<script>
+document.querySelectorAll('.video-play').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?rel=0&autoplay=1';
+    f.title = b.dataset.title;
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  });
+});
+</script>
 </body>
 </html>

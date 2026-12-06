@@ -173,7 +173,7 @@
       </div>
       <figure class="phones">
         <div>
-          <img src="crm/img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="Plan dnia agenta nieruchomości: spotkania z potwierdzeniem i zadania na dziś">
+          <img src="crm/img/nieruchomosci.png" width="375" height="812" loading="lazy" alt="Start w CRM agenta nieruchomości: najbliższe spotkanie potwierdzone SMS-em jako duża karta, kolejne spotkania dnia z kolorem statusu">
           <img src="crm/img/kredyty.png" width="375" height="812" loading="lazy" alt="Radar refinansowania dla doradcy kredytowego: klienci, którym nowa oferta obniży ratę">
           <img src="crm/img/ubezpieczenia.png" width="375" height="812" loading="lazy" alt="Polisy do odnowienia w ciągu 30 dni z kwotą składki">
         </div>
@@ -204,7 +204,7 @@
       <p class="lead">Mój największy projekt do tej pory. Pokazuje, jak w praktyce łączę automatyzację, dane i AI w jednym narzędziu.</p>
     </div>
     <figure class="demo">
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ld-EnDsoVAE?rel=0" title="CRM dla agencji nieruchomości: prezentacja" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <div class="video"><button type="button" class="video-play" data-yt="ld-EnDsoVAE" data-title="CRM dla agencji nieruchomości: prezentacja" aria-label="Odtwórz prezentację CRM (8 min, YouTube)"><img src="img/demo-poster.jpg" width="1280" height="720" loading="lazy" alt=""><span class="video-btn" aria-hidden="true">Obejrzyj prezentację · 8 min</span></button></div>
       <figcaption>Prezentacja CRM w 8 minut: nagranie po spotkaniu, zadania, SMS-y, dane rynkowe i wycena. Dane klientów są wymyślone.</figcaption>
     </figure>
     <div class="case">
@@ -236,7 +236,7 @@
                 <h4>Kalendarz i kontakt z klientem</h4>
                 <ul class="feature-list">
                   <li><b>Kalendarz Google i poczta.</b> Spotkania synchronizują się w obie strony i są dopasowywane do klientów. Zapytanie z Otodom staje się zadaniem przypisanym do właściwej oferty, z powiadomieniem na telefon. E-maile, na które nikt nie odpisał od ponad doby, też trafiają na listę zadań.</li>
-                  <li><b>Plan na dziś.</b> Rano powiadomienie ze spotkaniami i zadaniami na dziś. Ekran startowy pokazuje dzisiejsze spotkania z dojazdem i zaległe zadania do odhaczenia jednym dotknięciem.</li>
+                  <li><b>Plan na dziś.</b> Rano powiadomienie ze spotkaniami i zadaniami na dziś. Na ekranie startowym najbliższe spotkanie jest dużą kartą w kolorze statusu (potwierdzone, bez odpowiedzi, inny termin) z nawigacją, telefonem i briefem. Pod nią zadania do odhaczenia jednym dotknięciem i „Co nowego”: nieodebrane połączenia, odpowiedzi klientów i zapytania z ostatnich 48 godzin.</li>
                   <li><b>Telefony i SMS-y klienta.</b> Historia rozmów i wiadomości z numerem klienta trafia na jego kartę, razem z notatkami, spotkaniami i e-mailami. Aplikacja pilnuje też, z kim agent dawno nie rozmawiał.</li>
                   <li><b>Przypomnienia SMS i brief przed spotkaniem.</b> Klient potwierdza, przekłada lub odwołuje termin, odpisując na SMS, a aplikacja sama odczytuje odpowiedź. Przed spotkaniem agent dostaje krótki brief z historii klienta.</li>
                 </ul>
@@ -273,7 +273,7 @@
         <a class="btn btn-ghost" href="crm/">CRM dla agentów i doradców</a>
       </div>
       <figure class="shot case-side">
-        <img src="crm/img/spotkanie.png" width="375" height="812" loading="lazy" alt="Ekran aplikacji: klientka potwierdziła spotkanie odpowiedzią na SMS, poniżej krótki brief przed spotkaniem">
+        <img src="crm/img/spotkanie.png" width="375" height="812" loading="lazy" alt="Ekran aplikacji: SMS wysłany o 7:00, klientka odpisała o 7:14 i spotkanie jest potwierdzone; poniżej brief przed spotkaniem">
         <figcaption>Ekran z aplikacji, dane fikcyjne</figcaption>
       </figure>
     </div>
@@ -334,5 +334,18 @@
   </div>
 </footer>
 
+<script>
+document.querySelectorAll('.video-play').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?rel=0&autoplay=1';
+    f.title = b.dataset.title;
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  });
+});
+</script>
 </body>
 </html>
