@@ -22,3 +22,14 @@
   }, { rootMargin: '-35% 0px -55% 0px' });
   for (const el of map.keys()) io.observe(el);
 })();
+
+// Reveals blocks as they scroll into view (styles live under .js .reveal).
+(() => {
+  const els = document.querySelectorAll('.reveal');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window)) { els.forEach((el) => el.classList.add('in')); return; }
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }, { rootMargin: '0px 0px -10% 0px', threshold: .12 });
+  els.forEach((el) => io.observe(el));
+})();
