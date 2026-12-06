@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,8 +21,9 @@
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.replace("no-js","js")</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -56,6 +57,10 @@
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22c5.5-2.5 8-6.5 8-12V5l-8-3-8 3v5c0 5.5 2.5 9.5 8 12z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-steps" viewBox="0 0 24 24"><path d="M3 20h5v-5h5v-5h5V5h3"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1.4 1.4 0 0 0 2-2"/><path d="m14 14 2.5 2.5a1.4 1.4 0 0 0 2-2L15 11l-1.5 1a2 2 0 0 1-2.5-3l3-2.5a3 3 0 0 1 3.5-.2L21 8"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1.4 1.4 0 0 0 2-2"/><path d="M3 4h8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
     <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 9 12 4 2 9l10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
   </defs>
 </svg>
@@ -64,11 +69,10 @@
   <div class="wrap nav">
     <a class="brand" href="#"><img class="brand-mark" src="../favicon.svg" width="28" height="28" alt="">Kacper Kalinowski</a>
     <nav class="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#work">Work</a>
-      <a href="crm/">CRM</a>
       <a href="#process">Process</a>
-      <a href="#about">About</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="nav-right">
@@ -80,35 +84,89 @@
 
 <main>
 
-<section class="hero">
+<section class="hero hero-loud">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="dots"></span></div>
   <div class="wrap hero-grid">
     <div>
-      <h1>Less manual work, better decisions in&nbsp;your business.</h1>
-      <p class="lead">I automate repetitive tasks, build CRMs shaped around your business and put AI to work. For small and medium businesses.</p>
+      <p class="chip"><svg aria-hidden="true"><use href="#i-zap"/></svg>The first consultation is free</p>
+      <p class="hello">Hi, I’m Kacper Kalinowski</p>
+      <h1>I help businesses do <mark class="hl">less&nbsp;manual&nbsp;work</mark> <span class="soft">and make decisions based on&nbsp;data.</span></h1>
+      <p class="lead">I’m a data scientist based in Warsaw. By day I work with data at an international organisation and deploy AI models. Outside that, I do the same for small and medium businesses: I automate repetitive work, build tools that fit the way you work and organise your data so it shows what to do next.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#contact">Book a free consultation</a>
-        <a class="link" href="#work">See a project</a>
+        <a class="btn btn-ghost" href="#services">See how I can help</a>
       </div>
-      <p class="free-note">Data scientist based in Warsaw. I work remotely or on-site. The first conversation is free.</p>
-    </div>
-    <figure class="memo">
-      <p class="memo-label"><span>Voice note after a meeting</span><span>0:28</span></p>
-      <blockquote class="memo-quote">“I was with Ms Nowak in Mokotów. She's looking for <mark>three rooms, sixty to seventy square metres</mark>, budget <mark>up to nine hundred fifty thousand, with a mortgage</mark>. She liked the flat but <mark>she's worried about street noise</mark>. We set up <mark>a second viewing on Thursday at five</mark>.”</blockquote>
-      <dl class="record">
-        <div><dt>Needs</dt><dd>3 rooms, 60–70 m², Mokotów</dd></div>
-        <div><dt>Budget</dt><dd>up to PLN 950k, mortgage</dd></div>
-        <div><dt>Objections</dt><dd>street noise</dd></div>
-        <div><dt>Next step</dt><dd>viewing, Thursday 5 pm</dd></div>
+      <dl class="stats">
+        <div><dt>30–45 min</dt><dd>free consultation</dd></div>
+        <div><dt>1–2 days</dt><dd>to reply</dd></div>
+        <div><dt>EN · PL</dt><dd>remote or in Warsaw</dd></div>
       </dl>
-      <figcaption>This is how the CRM I built for a real estate agent works: a few spoken sentences become a client record and a calendar event. Fictional data; the app itself is in Polish.</figcaption>
+    </div>
+    <figure class="hero-photo">
+      <img src="../img/kacper.jpg" width="480" height="600" alt="Kacper Kalinowski">
+      <figcaption class="badge"><img src="../favicon.svg" width="40" height="40" alt=""><span><b>Data Scientist</b><span>SGH Warsaw · Big Data</span></span></figcaption>
+      <div class="float f-voice" aria-hidden="true">
+        <span class="f-icon"><svg><use href="#i-mic"/></svg></span>
+        <span><b>Voice note</b><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
+      </div>
+      <div class="float f-chart" aria-hidden="true">
+        <b>Weekly report</b>
+        <span class="f-sub">sent automatically · Mon 7:00</span>
+        <span class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="float f-task" aria-hidden="true">
+        <span class="f-ok"><svg><use href="#i-check"/></svg></span>
+        <span><b>Task added</b><span class="f-sub">from a client’s email</span></span>
+      </div>
     </figure>
   </div>
 </section>
 
-<section class="problems">
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Process automation</span><span>Custom CRM</span><span>AI assistant on your documents</span><span>Dashboards and reports</span><span>Posts built on data</span><span>AI adoption in teams</span><span>Python</span><span>SQL</span><span>LLMs and RAG</span>
+    <span>Process automation</span><span>Custom CRM</span><span>AI assistant on your documents</span><span>Dashboards and reports</span><span>Posts built on data</span><span>AI adoption in teams</span><span>Python</span><span>SQL</span><span>LLMs and RAG</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap sect">
+    <header><h2>About me</h2></header>
+    <div class="sect-body about-text">
+      <p class="lead">I combine two things: data analysis and building tools that work. In my day job I work with data and AI models at a large organisation. In projects for businesses I start with how people actually work, and only then choose the technology.</p>
+      <p>The work varies, from a single report that saves someone a day each month to an app someone uses every day. What they share is that they have to work in real life, not just in a demo.</p>
+      <div class="edu"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg><div><p class="edu-school">SGH Warsaw School of Economics</p><p class="edu-field">Quantitative Methods in Economics and Information Systems, and Big Data</p></div></div>
+      <dl class="facts">
+        <div><dt>Work</dt><dd>Data Scientist at a large organisation</dd></div>
+        <div><dt>Languages</dt><dd>English and Polish, fluent</dd></div>
+        <div><dt>Location</dt><dd>Warsaw, remote and on-site</dd></div>
+      </dl>
+      <p class="tools-label">Tools I use</p>
+      <ul class="tags">
+        <li>Python</li><li>SQL</li><li>PostgreSQL</li><li>TypeScript</li><li>Next.js</li><li>Supabase</li><li>LLMs and the Claude API</li><li>RAG</li><li>machine learning</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="values">
+  <div class="wrap">
+    <div class="section-head"><h2>What matters to me</h2></div>
+      <ul class="tiles tiles-3 tiles-open">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg><h3>Your business first</h3><p>I ask how you work, where time is lost and what data you already have. The technology comes last.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><h3>Honest numbers</h3><p>I don’t promise savings I haven’t measured. I say plainly what works, what isn’t there yet and where the data comes from.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-steps"/></svg><h3>Small steps</h3><p>We start with one thing that works from the first week. We add more once it has proven itself.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>Plain language</h3><p>You don’t need to know the technology. I explain without jargon and hand over every tool with instructions.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><h3>Safe data</h3><p>GDPR compliant, on EU-hosted services, with access only for people who need it.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-handshake"/></svg><h3>I stay after launch</h3><p>When something is missing or changes, I build it in. The tool grows with the business.</p></li>
+      </ul>
+  </div>
+</section>
+
+<section class="problems" id="problems">
   <div class="wrap">
     <div class="section-head"><h2>Where businesses lose the most time</h2></div>
-      <ul class="tiles tiles-4 tiles-quiet">
+      <ul class="tiles tiles-4 tiles-quiet reveal">
         <li><svg class="ic" aria-hidden="true"><use href="#i-sheet"/></svg><h3>Manual reports</h3><p>Days spent copying data between Excel files.</p></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>Knowledge in people’s heads</h3><p>What was agreed with clients is scattered across notes and emails.</p></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg><h3>Gut-feeling decisions</h3><p>The data is there, but nobody has time to analyse it.</p></li>
@@ -121,29 +179,41 @@
   <div class="wrap">
     <div class="section-head">
       <h2>How I can help</h2>
-      <p class="lead">I start with how your business works, not with the technology.</p>
+      <p class="lead">The six things I do most often. Each works on its own or combined with the others.</p>
     </div>
-      <ul class="tiles tiles-3">
-        <li><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg><h3>Process automation</h3><p>Reports, data entry, emails and reminders that run on their own.</p></li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><h3>Custom CRM</h3><p>Clients, meetings and tasks on your phone, synced with Google Calendar.</p></li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-docsearch"/></svg><h3>AI assistant on your documents</h3><p>Answers questions from your company’s procedures, offers and contracts.</p></li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><h3>Data, reports and decisions</h3><p>Clear dashboards and analysis: where the business makes and loses money.</p></li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><h3>Social media posts</h3><p>Carousels and reel scripts built on your data and what works in your industry.</p></li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-team"/></svg><h3>AI adoption in your team</h3><p>Workshops and ground rules for using AI safely, GDPR and EU AI Act compliant.</p></li>
+      <ul class="bento">
+        <li class="bento-dark bento-wide reveal">
+          <svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg>
+          <h3>Process automation</h3>
+          <p>Reports, data entry, emails and reminders that run on their own.</p>
+          <div class="flow" aria-hidden="true"><span>Email</span><i></i><span>Sheet</span><i></i><span>Report</span><i></i><span class="flow-end">Sent</span></div>
+        </li>
+        <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><h3>Custom CRM</h3><p>Clients, meetings and tasks on your phone, synced with Google Calendar.</p></li>
+        <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-docsearch"/></svg><h3>AI assistant on your documents</h3><p>Answers questions from your company’s procedures, offers and contracts.</p></li>
+        <li class="bento-green bento-wide reveal">
+          <svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>
+          <h3>Data, reports and decisions</h3>
+          <p>Clear dashboards and analysis: where the business makes and loses money.</p>
+          <div class="mini-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </li>
+        <li class="bento-wide reveal"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><h3>Social media posts</h3><p>Carousels and reel scripts built on your data and what works in your industry.</p></li>
+        <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-team"/></svg><h3>AI adoption in your team</h3><p>Workshops and ground rules for using AI safely, GDPR and EU AI Act compliant.</p></li>
       </ul>
   </div>
 </section>
 
 <section id="industries">
   <div class="wrap">
-    <div class="section-head"><h2>What this looks like in practice</h2></div>
+    <div class="section-head"><h2>Examples from different industries</h2><p class="lead">A few things I have built or can build. The CRM is where I’ve put the most work, but it’s only one kind of project.</p></div>
+    <div class="stack reveal">
+    <div class="stack-tab" aria-hidden="true"><span>Insurance</span><span>Policies to renew</span></div>
+    <div class="stack-tab" aria-hidden="true"><span>Mortgages</span><span>Refinancing radar</span></div>
     <article class="practice-main">
       <div class="practice-text">
-        <svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg>
-        <p class="who">Real estate, mortgages, insurance</p>
-        <h3>CRM with voice notes</h3>
-        <p>After a meeting you record a few sentences. The system saves the client’s needs, creates tasks and puts meetings in the calendar.</p>
-        <a class="more" href="crm/">See how the CRM works</a>
+        <p class="chip"><svg aria-hidden="true"><use href="#i-phone"/></svg>Real estate, mortgages, insurance</p>
+        <h3>A CRM that fills itself in</h3>
+        <p>Inquiries, emails, calls and meetings land on the client card by themselves, and the app reminds you what to do next. The same app in three industries.</p>
+        <a class="btn btn-primary" href="crm/">See how the CRM works</a>
       </div>
       <figure class="phones">
         <div>
@@ -154,6 +224,7 @@
         <figcaption>The same app in three industries. Fictional data, in Polish.</figcaption>
       </figure>
     </article>
+    </div>
     <div class="practice-more">
       <article>
         <svg class="ic" aria-hidden="true"><use href="#i-package"/></svg>
@@ -174,7 +245,8 @@
 <section id="work">
   <div class="wrap">
     <div class="section-head">
-      <h2>A CRM with a voice assistant, and Instagram posts, for a real estate agent</h2>
+      <h2>Case study: tools for a real estate agent</h2>
+      <p class="lead">My biggest project so far. It shows how I combine automation, data and AI in a single tool.</p>
     </div>
     <figure class="demo">
       <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ld-EnDsoVAE?rel=0" title="Real estate CRM demo (in Polish)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -184,12 +256,12 @@
       <div>
         <div class="case-block">
           <h3>The challenge</h3>
-          <p>A real estate agent in Warsaw running a one-person business. No time for notes after meetings, confirming appointments or Instagram.</p>
+          <p>A real estate agent in Warsaw running a one-person business. Client information was spread across Gmail, his calendar, his phone and Otodom (Poland’s main property portal), and there was no time for notes, confirming appointments or Instagram.</p>
         </div>
         <div class="case-block">
           <h3>The solution</h3>
           <ul class="tiles tiles-2 tiles-compact">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><h3>After the meeting</h3><p>He records a few sentences in the car, and AI turns them into a note, tasks and meetings.</p></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg><h3>Fills itself in</h3><p>Otodom inquiries, unanswered emails, calls and texts land on the client card. The agent adds the rest by voice.</p></li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><h3>Calendar and clients</h3><p>Calendar, email, calls and texts on the client card. Meetings confirmed by SMS.</p></li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><h3>Market and valuations</h3><p>Notarial deed prices, about 50 developers on a map and a ready valuation.</p></li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><h3>Listings and documents</h3><p>PDF offers, contract details via a secure link, and Instagram posts.</p></li>
@@ -253,34 +325,17 @@
   </div>
 </section>
 
-<section id="process">
+<section id="process" class="dark-panel">
   <div class="wrap">
     <div class="section-head">
       <h2>From first conversation to a working solution</h2>
     </div>
     <ol class="steps">
-      <li class="step"><h3>Consultation</h3><p><span class="free">Free.</span> A 30–45 minute conversation about your business: how you work, where time is lost and what data you already have.</p></li>
-      <li class="step"><h3>Proposal and plan</h3><p>Within a few days you get a concrete proposal: what I'll build, how long it takes and what results to expect.</p></li>
-      <li class="step"><h3>Pilot</h3><p>We start with a small, working step so you can see the value in practice quickly.</p></li>
-      <li class="step"><h3>Rollout and support</h3><p>I expand the solution, hand it over to your team with documentation and stay available.</p></li>
+      <li class="step reveal"><h3>Consultation</h3><p><span class="free">Free.</span> A 30–45 minute conversation about your business: how you work, where time is lost and what data you already have.</p></li>
+      <li class="step reveal"><h3>Proposal and plan</h3><p>Within a few days you get a concrete proposal: what I’ll build, how long it takes and what results to expect.</p></li>
+      <li class="step reveal"><h3>Pilot</h3><p>We start with a small, working step so you can see the value in practice quickly.</p></li>
+      <li class="step reveal"><h3>Rollout and support</h3><p>I expand the solution, hand it over to your team with documentation and stay available.</p></li>
     </ol>
-  </div>
-</section>
-
-<section id="about">
-  <div class="wrap sect">
-    <header class="about-head"><h2>Hi, I'm Kacper</h2><img class="portrait" src="../img/kacper.jpg" width="480" height="600" loading="lazy" alt="Kacper Kalinowski"></header>
-    <div class="sect-body about-text">
-      <p class="lead">I'm a data scientist. By day I work with data at a global corporation, and I'm growing as an AI engineer, deploying AI models in production environments.</p>
-      <p>Outside my day job I build a CRM that a real estate agent in Warsaw uses every day, so I know how these tools hold up in real work.</p>
-      <div class="edu"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg><div><p class="edu-school">SGH Warsaw School of Economics</p><p class="edu-field">Quantitative Methods in Economics and Information Systems, and Big Data</p></div></div>
-      <dl class="facts">
-        <div><dt>Work</dt><dd>Data Scientist in a large organisation</dd></div>
-        <div><dt>Languages</dt><dd>English and Polish, fluent</dd></div>
-        <div><dt>Location</dt><dd>Warsaw, remote and on-site</dd></div>
-      </dl>
-      <p class="tools"><b>Tools:</b> Python, SQL, PostgreSQL, TypeScript, Next.js, Supabase, LLMs and the Claude API, RAG, machine learning.</p>
-    </div>
   </div>
 </section>
 
@@ -299,19 +354,27 @@
 </section>
 
 <section id="contact">
-  <div class="wrap contact">
+  <div class="wrap">
+  <div class="contact contact-card reveal">
     <div>
-      <h2>Let's talk about your business</h2>
-      <p>Write a few sentences about what your company does and what takes up most of your team's time. I'll reply within 1–2 business days and suggest a time for a free consultation.</p>
+      <h2>Let’s talk <span class="soft">about your business</span></h2>
+      <p>Write a few sentences about what your company does and what takes up most of your team’s time. I’ll reply within 1–2 business days and suggest a time for a free consultation.</p>
       <a class="mail" href="mailto:kacper.kalinowski771@gmail.com?subject=Free%20consultation">kacper.kalinowski771@gmail.com</a>
       <div><a class="btn btn-primary" href="mailto:kacper.kalinowski771@gmail.com?subject=Free%20consultation">Email me</a></div>
+      <ul class="checks">
+        <li><span class="dot dot-ok"></span>First consultation is free</li>
+        <li><span class="dot"></span>Concrete proposal and plan afterwards</li>
+        <li><span class="dot"></span>In English or Polish</li>
+        <li><span class="dot"></span>Remote or on-site in Warsaw</li>
+      </ul>
     </div>
-    <ul>
-      <li>First consultation is free</li>
-      <li>Concrete proposal and plan afterwards</li>
-      <li>In English or Polish</li>
-      <li>Remote or on-site in Warsaw</li>
-    </ul>
+    <div class="vcard" aria-hidden="true">
+      <div class="vcard-top"><img src="../favicon.svg" width="28" height="28" alt=""><span class="chip chip-plain"><span class="dot dot-ok"></span>Warsaw · remote</span></div>
+      <img class="vcard-photo" src="../img/kacper.jpg" width="64" height="64" alt="">
+      <p class="vcard-name">Kacper Kalinowski</p>
+      <p class="vcard-role">Data, automation and AI for businesses</p>
+    </div>
+  </div>
   </div>
 </section>
 
@@ -324,5 +387,6 @@
   </div>
 </footer>
 
+<script src="../nav.js" defer></script>
 </body>
 </html>
