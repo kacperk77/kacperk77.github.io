@@ -1,0 +1,95 @@
+/*
+  Phone and tablet navigation, shared by every page that loads nav.js.
+  Up to 900px the section links fold into a menu behind a round button,
+  so the sticky header stays one slim row. On phones the header CTA moves
+  into the menu and a floating "book a call" pill follows the reader instead.
+  Without JS the pages keep the scrollable pill row from their own styles.
+*/
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { -webkit-tap-highlight-color: transparent; }
+a, button, summary { touch-action: manipulation; }
+
+/* Notched phones in landscape: keep content clear of the cut-out */
+@supports (padding: max(0px)) {
+  .wrap {
+    padding-left: max(var(--gutter, 32px), env(safe-area-inset-left));
+    padding-right: max(var(--gutter, 32px), env(safe-area-inset-right));
+  }
+}
+@media (max-width: 620px) { :root { --gutter: 16px; } }
+
+.nav-toggle, .menu-extra, .float-cta { display: none; }
+
+@media (max-width: 900px) {
+  html.js { scroll-padding-top: 84px; }
+  .js .wrap.nav {
+    position: relative; flex-wrap: nowrap; gap: 10px;
+    min-height: 64px; padding-top: 10px; padding-bottom: 10px;
+  }
+  .js .nav-right { display: flex; margin-left: auto; order: 0; }
+  .js .nav > .btn { margin-left: auto; }
+  .js .nav::after { content: none; }
+  .js .nav .lang { display: none; }
+
+  .js .nav-toggle {
+    display: grid; place-content: center; gap: 5px; flex: none;
+    width: 44px; height: 44px; padding: 0; margin: 0; border: 0; border-radius: 50%;
+    background: var(--surface); color: var(--ink); box-shadow: var(--shadow); cursor: pointer;
+  }
+  .nav-toggle span { display: block; width: 18px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .2s; }
+  .nav-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+
+  /* The section links become a dropdown card under the header */
+  .js .nav-links {
+    position: absolute; top: calc(100% + 4px); left: var(--gutter, 32px); right: var(--gutter, 32px);
+    display: none; flex-direction: column; gap: 2px; margin: 0; padding: 8px;
+    overflow: visible; max-height: calc(100vh - 90px); max-height: calc(100dvh - 90px); overflow-y: auto;
+    border-radius: 24px; background: var(--surface); box-shadow: var(--shadow-lg), 0 0 0 1px var(--line);
+  }
+  .js .menu-open .nav-links { display: flex; }
+  .js .nav-links a { padding: 14px 16px; font-size: 1.05rem; border-radius: 16px; white-space: normal; }
+  .js .nav-links a[aria-current="true"] { background: var(--surface-2); box-shadow: none; }
+
+  .js .menu-extra {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-top: 6px; padding: 12px 8px 4px 16px; border-top: 1px solid var(--line);
+  }
+  .menu-extra .lang { display: block !important; box-shadow: none; background: var(--surface-2); padding: 10px 16px; font-size: 1rem; }
+  .js .menu-extra .lang a { padding: 0; font-size: inherit; border-radius: 0; display: inline; }
+  .menu-extra .btn { display: none; }
+  .js .nav-links .menu-extra .btn { padding: 8px 8px 8px 20px; font-size: 1rem; border-radius: 999px; color: var(--btn-ink); background: var(--btn); white-space: nowrap; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .js .menu-open .nav-links { animation: menu-in .18s ease-out; }
+  }
+}
+
+/* Phones: the header is brand + menu button; the CTA lives in the menu and the floating pill */
+@media (max-width: 560px) {
+  .js .nav-right .btn, .js .nav > .btn { display: none; }
+  .js .nav-right { margin-left: auto; }
+  .js .nav-toggle { margin-left: auto; }
+  .js .menu-extra { padding-left: 8px; }
+  .js .menu-extra .btn { display: inline-flex; flex: 1 1 auto; }
+
+  .float-cta {
+    display: inline-flex; position: fixed; z-index: 9;
+    left: 50%; bottom: max(16px, env(safe-area-inset-bottom));
+    transform: translate(-50%, 0); max-width: calc(100% - 32px); white-space: nowrap;
+    box-shadow: 0 14px 30px -10px rgba(0, 0, 0, .55), 0 0 0 1px color-mix(in srgb, var(--btn-ink) 10%, transparent);
+    transition: transform .25s cubic-bezier(.3, .7, .4, 1), opacity .2s;
+  }
+  .float-cta[hidden] { display: inline-flex; opacity: 0; pointer-events: none; transform: translate(-50%, 140%); }
+  .float-cta:active { transform: translate(-50%, 1px); }
+  body:has(.float-cta) footer { padding-bottom: 96px; }
+}
+
+/* Tablets: a compact dropdown under the button rather than a full-width sheet */
+@media (min-width: 561px) and (max-width: 900px) {
+  .js .nav-links { left: auto; width: 320px; }
+}
+
+@keyframes menu-in { from { opacity: 0; transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .nav-toggle span, .float-cta { transition: none; } }

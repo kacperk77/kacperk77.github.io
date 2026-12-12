@@ -436,7 +436,7 @@ details p { margin: 0 0 20px; color: var(--ink-2); max-width: 40em; }
   display: flex; flex-direction: column; position: relative;
 }
 .vcard::before { content: ""; position: absolute; top: 12px; left: 50%; width: 44px; height: 6px; margin-left: -22px; border-radius: 6px; background: color-mix(in srgb, var(--ink) 12%, transparent); }
-.vcard:hover { transform: rotate(2deg) translateY(-4px); }
+@media (hover: hover) { .vcard:hover { transform: rotate(2deg) translateY(-4px); } }
 .vcard-top { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
 .vcard-photo { width: 64px; height: 64px; border-radius: 18px; object-fit: cover; margin-top: auto; box-shadow: var(--shadow); }
 .vcard-name { font-size: 1.35rem; font-weight: 500; letter-spacing: -.03em; margin: 14px 0 0; line-height: 1.2; }
@@ -680,7 +680,7 @@ html, body { overflow-x: clip; }
   .hero-loud { padding-top: 40px; padding-bottom: 72px; }
   .hero-loud h1 { font-size: clamp(2.3rem, 10vw, 2.9rem); }
   .hero-loud .hero-photo { width: 76%; margin: 24px auto 0; justify-self: center; }
-  .f-voice { left: -36px; top: 18px; transform: scale(.88); }
+  .f-voice { left: -36px; top: 18px; scale: .88; transform-origin: left center; }
   .f-chart { display: none; }
   .f-task { right: -24px; top: -16px; }
   .b1 { width: 320px; height: 320px; top: auto; bottom: 120px; right: -60px; }
@@ -692,4 +692,72 @@ html, body { overflow-x: clip; }
   .bento-wide { grid-column: auto; }
   .bento li { padding: 22px; }
   .dark-panel { border-radius: 28px; margin: 24px 8px; padding: 64px 0; }
+}
+
+/* ===== Phones and tablets ===== */
+
+/* The tilted marquee and floating cards must never widen the page on phones */
+main { overflow-x: clip; }
+
+@media (max-width: 1020px) {
+  /* One column: centre the portrait under the text instead of leaving it on the left */
+  .hero-loud .hero-photo, .hero-photo { justify-self: center; margin-left: auto; margin-right: auto; }
+  .hero-loud .hero-grid { gap: 48px; }
+  .case-side { justify-self: center; max-width: 260px; }
+  .shot-hero { max-width: 260px; }
+}
+@media (min-width: 621px) and (max-width: 1020px) {
+  /* Tablets: the portrait card sits a little smaller so the hero fits one screen better */
+  .hero-loud .hero-photo { width: min(340px, 60%); }
+  .contact-card { padding: 44px 40px; }
+  .vcard { justify-self: start; }
+}
+@media (max-width: 620px) {
+  .hero-loud { padding-top: 28px; padding-bottom: 64px; }
+  .hero-loud .hero-grid { gap: 40px; }
+  .hero-loud .hero-photo { width: min(300px, 78%); margin-top: 8px; }
+  .hello { margin-bottom: 10px; }
+  .hero .chip { margin-bottom: 16px; }
+  .hero .lead { margin: 20px 0 26px; }
+  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; }
+  .stats div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .cta-row .link { margin: 6px 0 0; }
+  .section-head { margin-bottom: 26px; }
+  .case-side { max-width: 220px; }
+  .case-block { margin-bottom: 32px; }
+  .demo { margin-bottom: 40px; }
+  .video { border-radius: var(--r); }
+  .posts { gap: 10px; }
+
+  /* Process: number beside the title, so four steps take half the scroll */
+  .step { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; align-items: center; padding: 20px 20px 22px; }
+  .step::before { margin: 0; }
+  .step h3 { margin: 0; }
+  .step p { grid-column: 1 / -1; margin: 12px 0 18px; }
+  .step::after { grid-column: 1 / -1; }
+  .dark-panel { padding: 56px 0; }
+
+  .faq details { border-radius: var(--r-sm); }
+  summary { padding: 16px 0; gap: 14px; }
+  .mail { font-size: 1.05rem; word-break: break-word; overflow-wrap: anywhere; }
+  .contact .btn { width: 100%; }
+  .contact .checks li { font-size: .88rem; }
+  .vcard { width: min(280px, 88%); justify-self: center; margin-top: 4px; }
+  footer .wrap { flex-direction: column; gap: 8px; }
+  .rows { padding: 4px 20px; }
+  .rows > li { padding: 18px 0; }
+  .cols > article, .vertical { padding: 22px; }
+  .services { padding: 4px 20px; }
+}
+@media (max-width: 380px) {
+  h1, .hero-loud h1 { font-size: 2.1rem; }
+  .f-voice { left: -28px; scale: .9; }
+  .f-task { right: -16px; scale: .9; }
+  .stats dt { font-size: 1.1rem; }
+}
+
+/* Phones held sideways: short screens, keep the hero compact */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero-loud { padding-top: 24px; padding-bottom: 48px; }
+  .hero-loud .hero-photo { width: min(260px, 50%); }
 }
