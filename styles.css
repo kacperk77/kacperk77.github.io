@@ -617,9 +617,11 @@ footer a { color: var(--ink-2); }
 .marquee span::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--pastel-2); margin-left: 0; }
 .marquee span:nth-child(3n)::after { background: var(--pastel-3); }
 .marquee span:nth-child(3n+1)::after { background: color-mix(in srgb, var(--accent) 55%, #fff); }
-@media (prefers-reduced-motion: no-preference) {
-  .marquee-track { animation: marquee 38s linear infinite; }
-}
+/* Always moves: phones with "reduce motion" or battery saver on get a slower, calmer pace
+   instead of a frozen strip. Pauses under the pointer on devices that hover. */
+.marquee-track { animation: marquee 38s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation-duration: 90s; } }
+@media (hover: hover) { .marquee:hover .marquee-track { animation-play-state: paused; } }
 @keyframes marquee { to { transform: translateX(-50%); } }
 html, body { overflow-x: clip; }
 
